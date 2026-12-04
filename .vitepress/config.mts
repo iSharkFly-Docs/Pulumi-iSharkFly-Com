@@ -253,7 +253,12 @@ export default defineConfig({
     resolve: {
       // 用自定义的语言切换组件替换默认主题的翻译菜单（与 Docs-iSharkFly-Com 一致）：
       // 对应语言没有当前页面时跳到该语言首页，而不是 404。
+      // VitePress 2.0.0-alpha.21 起两个组件合并为 VPNavTranslations；旧的两条保留，兼容 alpha.17。
       alias: [
+        {
+          find: /^.*\/VPNavTranslations\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/components/NavTranslationsLanguageSwitcher.vue', import.meta.url)),
+        },
         {
           find: /^.*\/VPNavBarTranslations\.vue$/,
           replacement: fileURLToPath(new URL('./theme/components/NavBarLanguageSwitcher.vue', import.meta.url)),
