@@ -1,5 +1,5 @@
 import { computed } from 'vue';
-import { useData } from 'vitepress';
+import { useData, useRoute } from 'vitepress';
 
 type Reading = 'zh' | 'en';
 
@@ -21,7 +21,12 @@ function pageUrl(base: string, page: string) {
 }
 
 export function useLanguageSwitcher() {
-  const { page, theme, hash } = useData();
+  const data = useData();
+  const { page, theme } = data;
+  const route = useRoute();
+  // alpha.17 的 hash 在 useData() 里；alpha.21 起移到 useRoute().hash。
+  const currentHash = () =>
+    ((data as { hash?: { value: string } }).hash?.value ?? (route as { hash?: string }).hash ?? '');
   const config = computed(() => theme.value.languageSwitcher as SwitcherConfig);
 
   const current = computed(() => {
@@ -39,7 +44,7 @@ export function useLanguageSwitcher() {
     const pages = config.value.pages[reading] ?? [];
     if (!pages.includes(current.value.page))
       return base;
-    return pageUrl(base, current.value.page) + (keepHash ? hash.value : '');
+    return pageUrl(base, current.value.page) + (keepHash ? currentHash() : '');
   }
 
   const isZh = computed(() => current.value.reading === 'zh');
