@@ -1,0 +1,39 @@
+---
+title: "Scan AWS GovCloud and more partitions with Pulumi Insights"
+description: "Pulumi Insights now scans every AWS partition — GovCloud, ISO, European Sovereign, China — alongside Standard commercial."
+date: 2026-04-14
+authors: ["alejandro-cotroneo"]
+tags: ["insights", "aws", "features", "cloud-engineering"]
+---
+# Scan AWS GovCloud and more partitions with Pulumi Insights
+
+<p class="blog-meta">2026-04-14 · alejandro-cotroneo</p>
+
+Pulumi Insights account scanning now supports every AWS partition. If your workloads run in GovCloud, China, the European Sovereign Cloud, or one of the ISO intelligence-community clouds, you can get the same resource discovery, cross-account search, and AI-assisted insights that commercial accounts already have.
+
+
+## Supported partitions
+
+1. AWS Standard (Commercial)
+1. AWS GovCloud (US)
+1. AWS ISO (US)
+1. AWS ISOB (US)
+1. AWS ISOF (US)
+1. AWS ISOE (Europe)
+1. AWS European Sovereign Cloud
+1. AWS China
+
+You can also exclude specific regions from discovery — useful when regions are disabled by SCPs or fall outside an audit's scope.
+
+![Choosing an AWS partition when creating an Insights account](/en/blog/scan-aws-govcloud-china-with-pulumi-insights/aws-partition-picker.png)
+
+## Set it up
+
+In the Pulumi Cloud console:
+
+1. Go to **Accounts → Create account**.
+1. Select **AWS** as the provider.
+1. Under **Add your configuration**, pick the target partition.
+1. Supply credentials via a Pulumi ESC environment. The OIDC trust policy uses the partition-appropriate ARN prefix (`arn:aws-us-gov:`, `arn:aws-cn:`, etc.).
+
+For IAM and ESC setup, see the [Insights accounts docs](/en/docs/discovery-governance/concepts/discovery/cloud-accounts/). Log in to [Pulumi Cloud](https://app.pulumi.com/) to get started.

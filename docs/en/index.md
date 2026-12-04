@@ -11,30 +11,30 @@ hero:
     alt: Pulumi
   actions:
     - theme: brand
-      text: Get Started
-      link: /docs/get-started/
+      text: Install Pulumi
+      link: /en/docs/install/
     - theme: alt
       text: Docs
-      link: /docs/
+      link: /en/docs/
     - theme: alt
       text: Blog
-      link: /blog/
+      link: /en/blog/
 
 features:
-  - title: Get Started
-    details: Install Pulumi, pick your language and cloud (AWS, Azure, Google Cloud, Kubernetes), and run your first deployment in minutes.
-    link: /docs/get-started/
-  - title: Architecture & Concepts
+  - title: Infrastructure as Code
     details: Learn the core Pulumi concepts — projects, stacks, resources, inputs and outputs, config and secrets, state and backends.
-    link: /docs/intro/concepts/
-  - title: Guides
-    details: Practical guides on continuous delivery, the Automation API, CrossGuard policy as code, testing, and migrating from other tools.
-    link: /docs/guides/
+    link: /en/docs/iac/concepts/
+  - title: Pulumi ESC
+    details: Environments, secrets and configuration management for your infrastructure and applications.
+    link: /en/docs/esc/
+  - title: Blog
+    details: Product announcements, tutorials and best practices from the Pulumi team.
+    link: /en/blog/
   - title: Quick Navigation
     details: Other iSharkFly documentation sites — Angular, TypeScript, Docker, Druid, OpenSearch and more.
     link: https://docs.isharkfly.com/
 ---
 
 ::: info
-Most pages are currently available in Chinese only. Links on this page open the Chinese version.
+The English pages are synced from the official Pulumi documentation ([github.com/pulumi/docs](https://github.com/pulumi/docs)) without translation.
 :::

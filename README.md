@@ -62,6 +62,26 @@ pnpm run docs:preview  # 预览编译结果
 * CLI 命令参考和 API 参考（`/docs/reference/cli`、`/docs/reference/pkg`）由 Pulumi 官方从源代码生成，不在本仓库中，链接直接指向 [pulumi.com](https://www.pulumi.com/docs/reference/)。
 * 旧地址（Hugo 的 `aliases` 和 `redirect_to`）的跳转规则在 `docs/public/_redirects` 中维护。
 
+## 英文页面（/en/）
+
+英文页面是 Pulumi 官方文档 [pulumi/docs](https://github.com/pulumi/docs) 的英文原文，不做翻译，由脚本同步生成：
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/pulumi/docs.git ../pulumi-docs
+git -C ../pulumi-docs sparse-checkout set content/docs content/blog static layouts/shortcodes
+python scripts/sync_en_from_upstream.py ../pulumi-docs   # 需要 PyYAML
+```
+
+脚本会重新生成下面这些文件，不要手工修改（`docs/en/index.md` 英文首页是手写的，不受影响）：
+
+| 路径 | 说明 |
+|---|---|
+| `docs/en/docs/`、`docs/en/blog/` | 文档和博客页面，Hugo 短代码已转换成 VitePress 写法 |
+| `docs/public/en/` | 页面引用的图片、视频等静态文件 |
+| `.vitepress/sidebar.en.json` | 英文侧边栏（按官方文档的目录结构和菜单权重生成） |
+
+站内链接指向本站已有的英文页面；本站没有的页面（Registry、`/up/`、产品页等）指向 [pulumi.com](https://www.pulumi.com/)。
+
 ## 部署
 
 Jenkins（见 `Jenkinsfile`）使用 corepack + pnpm 编译站点，并通过 wrangler 部署到 Cloudflare Workers 静态资源（见 `wrangler.jsonc`）：

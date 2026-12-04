@@ -3,13 +3,15 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type DefaultTheme } from 'vitepress';
 import sidebarJson from './sidebar.json' with { type: 'json' };
+import sidebarEnJson from './sidebar.en.json' with { type: 'json' };
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const srcDir = path.join(rootDir, 'docs');
 
-// Generated from the Hugo menus / weights when the site was migrated; edit by hand from now on.
-// 中文侧边栏；英文侧边栏由 mapSidebarMulti 从这里生成。
+// 中文侧边栏：迁移时由 Hugo 的菜单和权重生成，之后手工维护。
 const sidebar = sidebarJson as DefaultTheme.SidebarMulti;
+// 英文侧边栏：由 scripts/sync_en_from_upstream.py 根据 Pulumi 官方文档生成，不要手工修改。
+const sidebarEn = sidebarEnJson as DefaultTheme.SidebarMulti;
 
 const EN_PREFIX = '/en';
 
@@ -73,19 +75,10 @@ const zhSearchText = {
 const enThemeText: DefaultTheme.Config = {
   outline: { level: [2, 3], label: 'On this page' },
   footer: {
-    message: 'Translated from the official Pulumi documentation.',
+    message: 'Content from the official Pulumi documentation (github.com/pulumi/docs).',
     copyright: `Copyright © 2021-${new Date().getFullYear()} iSharkFly.com`,
   },
 };
-
-// 侧边栏只维护中文一份，英文侧边栏的文字由下表翻译，没有列出的保持原文。
-const enSidebarText: Record<string, string> = {
-  '全部文章': 'All Posts',
-};
-
-function enSidebarTextOf(text: string) {
-  return enSidebarText[text] ?? text.replace(/^(\d{4}) 年$/, '$1');
-}
 
 // 列出某个目录下的 .md 页面（相对路径）；根目录下跳过 en、public。
 function listPages(dir: string, rel = ''): string[] {
@@ -106,45 +99,6 @@ const pagesByLanguage = {
   zh: listPages(srcDir),
   en: listPages(path.join(srcDir, 'en')),
 };
-const enPages = new Set(pagesByLanguage.en);
-
-// 站内链接对应的 .md 页面，例如 /docs/ -> docs/index.md，/docs/intro -> docs/intro.md 或 docs/intro/index.md。
-function linkToPages(link: string): string[] {
-  const p = link.replace(/^\//, '').replace(/[#?].*$/, '');
-  if (p === '' || p.endsWith('/'))
-    return [`${p}index.md`];
-  if (p.endsWith('.md'))
-    return [p];
-  return [`${p}.md`, `${p}/index.md`];
-}
-
-// 英文版有这一页就指向 /en/...，否则仍指向中文页面，避免 404。
-function enLink(link: string) {
-  if (!link.startsWith('/'))
-    return link;
-  return linkToPages(link).some(page => enPages.has(page)) ? EN_PREFIX + link : link;
-}
-
-function mapSidebar(
-  items: DefaultTheme.SidebarItem[],
-  mapLink: (link: string) => string,
-  mapText: (text: string) => string,
-): DefaultTheme.SidebarItem[] {
-  return items.map(item => ({
-    ...item,
-    ...(item.text ? { text: mapText(item.text) } : {}),
-    ...(item.link ? { link: mapLink(item.link) } : {}),
-    ...(item.items ? { items: mapSidebar(item.items, mapLink, mapText) } : {}),
-  }));
-}
-
-// 多侧边栏按路径前缀匹配：英文页面在 /en/ 下，所以键也加上 /en 前缀。
-function enSidebarMulti(multi: DefaultTheme.SidebarMulti): DefaultTheme.SidebarMulti {
-  return Object.fromEntries(Object.entries(multi).map(([key, items]) => [
-    EN_PREFIX + key,
-    mapSidebar(items as DefaultTheme.SidebarItem[], enLink, enSidebarTextOf),
-  ]));
-}
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -179,11 +133,11 @@ export default defineConfig({
         ...enThemeText,
         nav: [
           { text: 'Home', link: `${EN_PREFIX}/` },
-          { text: 'Docs', link: enLink('/docs/'), activeMatch: '^(/en)?/docs/' },
-          { text: 'Blog', link: enLink('/blog/'), activeMatch: '^(/en)?/blog/' },
+          { text: 'Docs', link: `${EN_PREFIX}/docs/`, activeMatch: '^/en/docs/' },
+          { text: 'Blog', link: `${EN_PREFIX}/blog/`, activeMatch: '^/en/blog/' },
           isharkflyNav(false),
         ],
-        sidebar: enSidebarMulti(sidebar),
+        sidebar: sidebarEn,
       },
     },
   },
