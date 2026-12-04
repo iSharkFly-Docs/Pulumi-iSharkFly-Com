@@ -1,5 +1,17 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig, type DefaultTheme } from 'vitepress';
-import sidebar from './sidebar.json' with { type: 'json' };
+import sidebarJson from './sidebar.json' with { type: 'json' };
+
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const srcDir = path.join(rootDir, 'docs');
+
+// Generated from the Hugo menus / weights when the site was migrated; edit by hand from now on.
+// 中文侧边栏；英文侧边栏由 mapSidebarMulti 从这里生成。
+const sidebar = sidebarJson as DefaultTheme.SidebarMulti;
+
+const EN_PREFIX = '/en';
 
 const SITE_URL = 'https://pulumi.isharkfly.com/';
 const FORUM_URL = 'https://www.isharkfly.com';
@@ -58,12 +70,123 @@ const zhSearchText = {
   },
 };
 
+const enThemeText: DefaultTheme.Config = {
+  outline: { level: [2, 3], label: 'On this page' },
+  footer: {
+    message: 'Translated from the official Pulumi documentation.',
+    copyright: `Copyright © 2021-${new Date().getFullYear()} iSharkFly.com`,
+  },
+};
+
+// 侧边栏只维护中文一份，英文侧边栏的文字由下表翻译，没有列出的保持原文。
+const enSidebarText: Record<string, string> = {
+  '全部文章': 'All Posts',
+};
+
+function enSidebarTextOf(text: string) {
+  return enSidebarText[text] ?? text.replace(/^(\d{4}) 年$/, '$1');
+}
+
+// 列出某个目录下的 .md 页面（相对路径）；根目录下跳过 en、public。
+function listPages(dir: string, rel = ''): string[] {
+  if (!fs.existsSync(dir))
+    return [];
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    const entryRel = rel + entry.name;
+    if (entry.isDirectory()) {
+      if (!rel && ['en', 'public'].includes(entry.name))
+        return [];
+      return listPages(path.join(dir, entry.name), `${entryRel}/`);
+    }
+    return entry.name.endsWith('.md') ? [entryRel] : [];
+  });
+}
+
+const pagesByLanguage = {
+  zh: listPages(srcDir),
+  en: listPages(path.join(srcDir, 'en')),
+};
+const enPages = new Set(pagesByLanguage.en);
+
+// 站内链接对应的 .md 页面，例如 /docs/ -> docs/index.md，/docs/intro -> docs/intro.md 或 docs/intro/index.md。
+function linkToPages(link: string): string[] {
+  const p = link.replace(/^\//, '').replace(/[#?].*$/, '');
+  if (p === '' || p.endsWith('/'))
+    return [`${p}index.md`];
+  if (p.endsWith('.md'))
+    return [p];
+  return [`${p}.md`, `${p}/index.md`];
+}
+
+// 英文版有这一页就指向 /en/...，否则仍指向中文页面，避免 404。
+function enLink(link: string) {
+  if (!link.startsWith('/'))
+    return link;
+  return linkToPages(link).some(page => enPages.has(page)) ? EN_PREFIX + link : link;
+}
+
+function mapSidebar(
+  items: DefaultTheme.SidebarItem[],
+  mapLink: (link: string) => string,
+  mapText: (text: string) => string,
+): DefaultTheme.SidebarItem[] {
+  return items.map(item => ({
+    ...item,
+    ...(item.text ? { text: mapText(item.text) } : {}),
+    ...(item.link ? { link: mapLink(item.link) } : {}),
+    ...(item.items ? { items: mapSidebar(item.items, mapLink, mapText) } : {}),
+  }));
+}
+
+// 多侧边栏按路径前缀匹配：英文页面在 /en/ 下，所以键也加上 /en 前缀。
+function enSidebarMulti(multi: DefaultTheme.SidebarMulti): DefaultTheme.SidebarMulti {
+  return Object.fromEntries(Object.entries(multi).map(([key, items]) => [
+    EN_PREFIX + key,
+    mapSidebar(items as DefaultTheme.SidebarItem[], enLink, enSidebarTextOf),
+  ]));
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   srcDir: 'docs',
   lang: 'zh-CN',
   title: 'Pulumi 中文文档',
   description: 'Pulumi 基础设施即代码（IaC）中文文档和博客',
+  locales: {
+    root: {
+      label: '简体中文',
+      lang: 'zh-CN',
+      title: 'Pulumi 中文文档',
+      description: 'Pulumi 基础设施即代码（IaC）中文文档和博客',
+      themeConfig: {
+        ...zhThemeText,
+        nav: [
+          { text: '主页', link: '/' },
+          { text: '文档', link: '/docs/', activeMatch: '^/docs/' },
+          { text: '博客', link: '/blog/', activeMatch: '^/blog/' },
+          isharkflyNav(true),
+        ],
+        sidebar,
+      },
+    },
+    en: {
+      label: 'English',
+      lang: 'en-US',
+      link: `${EN_PREFIX}/`,
+      title: 'Pulumi Docs',
+      description: 'Pulumi Infrastructure as Code (IaC) docs and blog',
+      themeConfig: {
+        ...enThemeText,
+        nav: [
+          { text: 'Home', link: `${EN_PREFIX}/` },
+          { text: 'Docs', link: enLink('/docs/'), activeMatch: '^(/en)?/docs/' },
+          { text: 'Blog', link: enLink('/blog/'), activeMatch: '^(/en)?/blog/' },
+          isharkflyNav(false),
+        ],
+        sidebar: enSidebarMulti(sidebar),
+      },
+    },
+  },
   cleanUrls: true,
   lastUpdated: false,
   ignoreDeadLinks: true,
@@ -106,29 +229,40 @@ export default defineConfig({
     theme: { light: 'github-light', dark: 'github-dark' },
   },
   themeConfig: {
-    ...zhThemeText,
     // https://vitepress.dev/reference/default-theme-config
     logo: '/logos/brand/pulumi-mark-purple.svg',
-    nav: [
-      { text: '主页', link: '/' },
-      { text: '文档', link: '/docs/', activeMatch: '^/docs/' },
-      { text: '博客', link: '/blog/', activeMatch: '^/blog/' },
-      isharkflyNav(true),
-    ],
     search: {
       provider: 'local',
       options: {
-        translations: zhSearchText,
+        locales: {
+          root: { translations: zhSearchText },
+        },
       },
     },
-    // Generated from the Hugo menus / weights when the site was migrated; edit by hand from now on.
-    sidebar: sidebar as DefaultTheme.SidebarMulti,
     socialLinks: [
       { icon: 'git', link: `${REPO_URL}.git` },
     ],
     editLink: undefined,
+    languageSwitcher: {
+      enPrefix: EN_PREFIX,
+      pages: pagesByLanguage,
+    },
   } as DefaultTheme.Config,
   vite: {
     build: { chunkSizeWarningLimit: 4096 },
+    resolve: {
+      // 用自定义的语言切换组件替换默认主题的翻译菜单（与 Docs-iSharkFly-Com 一致）：
+      // 对应语言没有当前页面时跳到该语言首页，而不是 404。
+      alias: [
+        {
+          find: /^.*\/VPNavBarTranslations\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/components/NavBarLanguageSwitcher.vue', import.meta.url)),
+        },
+        {
+          find: /^.*\/VPNavScreenTranslations\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/components/NavScreenLanguageSwitcher.vue', import.meta.url)),
+        },
+      ],
+    },
   },
 });
