@@ -4,7 +4,8 @@ pipeline {
     options {
         ansiColor('xterm')
         disableConcurrentBuilds()
-        timeout(time: 30, unit: 'MINUTES')
+        // 加入英文页面（docs/en/）后，本地完整构建约 24 分钟
+        timeout(time: 60, unit: 'MINUTES')
     }
 
     tools {
@@ -18,7 +19,7 @@ pipeline {
         // 发布到线上的分支
         RELEASE_BRANCH = 'main'
         // Worker Preview 的自定义预览域名
-        PREVIEW_DOMAIN = 'docs.sharkdat.com'
+        PREVIEW_DOMAIN = 'pulumi.sharkdat.com'
         // Cloudflare API Token（Jenkins Secret text 凭据，需要 Workers Scripts:Edit 权限）
         CLOUDFLARE_API_TOKEN = credentials('sharkdat-cloudflare-api-token')
         // Cloudflare Account ID（Secret text 凭据）。设置后 wrangler 不再调用 /memberships 查询账号，
@@ -27,6 +28,8 @@ pipeline {
         // 不让 wrangler 发送使用统计、不弹交互提示
         WRANGLER_SEND_METRICS = 'false'
         CI = 'true'
+        // 中英文共 3000 多个页面，VitePress 构建会超出 Node 默认约 4 GB 的堆上限（JavaScript heap out of memory）
+        NODE_OPTIONS = '--max-old-space-size=8192'
     }
 
     stages {
@@ -89,7 +92,7 @@ pipeline {
                         }
 
                         // PR 或其他分支：创建/更新 Worker Preview，不影响线上流量
-                        // 访问地址：https://<previewName>.docs.sharkdat.com
+                        // 访问地址：https://<previewName>.pulumi.sharkdat.com
                         //          https://<previewName>-pulumi-isharkfly-com.huyuchengus.workers.dev
                         def branchArg = env.CHANGE_ID
                             ? "pr-${env.CHANGE_ID}"
@@ -119,7 +122,7 @@ pipeline {
                             """
                         }
 
-                        // 用新版 Previews（需要 wrangler >= 4.135.0），才会出现在自定义预览域名 docs.sharkdat.com 下。
+                        // 用新版 Previews（需要 wrangler >= 4.135.0），才会出现在自定义预览域名 pulumi.sharkdat.com 下。
                         // Jenkins 检出的是 detached HEAD，无法自动识别分支，所以必须显式传 --name。
                         sh """
                             pnpm exec wrangler preview --config ${env.WRANGLER_CONFIG} --env="" \
