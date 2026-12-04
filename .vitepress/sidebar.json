@@ -1,0 +1,2380 @@
+{
+  "/docs/": [
+    {
+      "text": "Get Started",
+      "link": "/docs/get-started/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "AWS",
+          "link": "/docs/get-started/aws/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Before You Begin",
+              "link": "/docs/get-started/aws/begin/"
+            },
+            {
+              "text": "Create a New Project",
+              "link": "/docs/get-started/aws/create-project/"
+            },
+            {
+              "text": "Review the New Project",
+              "link": "/docs/get-started/aws/review-project/"
+            },
+            {
+              "text": "Deploy the Stack",
+              "link": "/docs/get-started/aws/deploy-stack/"
+            },
+            {
+              "text": "Modify the Program",
+              "link": "/docs/get-started/aws/modify-program/"
+            },
+            {
+              "text": "Deploy the Changes",
+              "link": "/docs/get-started/aws/deploy-changes/"
+            },
+            {
+              "text": "Destroy the Stack",
+              "link": "/docs/get-started/aws/destroy-stack/"
+            },
+            {
+              "text": "Next Steps",
+              "link": "/docs/get-started/aws/next-steps/"
+            }
+          ]
+        },
+        {
+          "text": "Azure",
+          "link": "/docs/get-started/azure/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Before You Begin",
+              "link": "/docs/get-started/azure/begin/"
+            },
+            {
+              "text": "Create a New Project",
+              "link": "/docs/get-started/azure/create-project/"
+            },
+            {
+              "text": "Review the New Project",
+              "link": "/docs/get-started/azure/review-project/"
+            },
+            {
+              "text": "Deploy the Stack",
+              "link": "/docs/get-started/azure/deploy-stack/"
+            },
+            {
+              "text": "Modify the Program",
+              "link": "/docs/get-started/azure/modify-program/"
+            },
+            {
+              "text": "Deploy the Changes",
+              "link": "/docs/get-started/azure/deploy-changes/"
+            },
+            {
+              "text": "Destroy the Stack",
+              "link": "/docs/get-started/azure/destroy-stack/"
+            },
+            {
+              "text": "Next Steps",
+              "link": "/docs/get-started/azure/next-steps/"
+            }
+          ]
+        },
+        {
+          "text": "Google Cloud",
+          "link": "/docs/get-started/gcp/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Before You Begin",
+              "link": "/docs/get-started/gcp/begin/"
+            },
+            {
+              "text": "Create a New Project",
+              "link": "/docs/get-started/gcp/create-project/"
+            },
+            {
+              "text": "Review the New Project",
+              "link": "/docs/get-started/gcp/review-project/"
+            },
+            {
+              "text": "Deploy the Stack",
+              "link": "/docs/get-started/gcp/deploy-stack/"
+            },
+            {
+              "text": "Modify the Program",
+              "link": "/docs/get-started/gcp/modify-program/"
+            },
+            {
+              "text": "Deploy the Changes",
+              "link": "/docs/get-started/gcp/deploy-changes/"
+            },
+            {
+              "text": "Destroy the Stack",
+              "link": "/docs/get-started/gcp/destroy-stack/"
+            },
+            {
+              "text": "Next Steps",
+              "link": "/docs/get-started/gcp/next-steps/"
+            }
+          ]
+        },
+        {
+          "text": "Kubernetes",
+          "link": "/docs/get-started/kubernetes/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Before You Begin",
+              "link": "/docs/get-started/kubernetes/begin/"
+            },
+            {
+              "text": "Create a New Project",
+              "link": "/docs/get-started/kubernetes/create-project/"
+            },
+            {
+              "text": "Review the New Project",
+              "link": "/docs/get-started/kubernetes/review-project/"
+            },
+            {
+              "text": "Deploy the Stack",
+              "link": "/docs/get-started/kubernetes/deploy-stack/"
+            },
+            {
+              "text": "Modify the Program",
+              "link": "/docs/get-started/kubernetes/modify-program/"
+            },
+            {
+              "text": "Deploy the Changes",
+              "link": "/docs/get-started/kubernetes/deploy-changes/"
+            },
+            {
+              "text": "Destroy the Stack",
+              "link": "/docs/get-started/kubernetes/destroy-stack/"
+            },
+            {
+              "text": "Next Steps",
+              "link": "/docs/get-started/kubernetes/next-steps/"
+            }
+          ]
+        },
+        {
+          "text": "Policy as Code (\"CrossGuard\")",
+          "link": "/docs/get-started/crossguard/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Authoring a Policy Pack",
+              "link": "/docs/get-started/crossguard/authoring-a-policy-pack/"
+            },
+            {
+              "text": "Enforcing a Policy Pack",
+              "link": "/docs/get-started/crossguard/enforcing-a-policy-pack/"
+            }
+          ]
+        },
+        {
+          "text": "Download and Install",
+          "link": "/docs/get-started/install/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Migrating to Pulumi 2.0",
+              "link": "/docs/get-started/install/migrating-2.0/"
+            },
+            {
+              "text": "Upgrading to Pulumi 3.0",
+              "link": "/docs/get-started/install/migrating-3.0/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Intro to Pulumi",
+      "link": "/docs/intro/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Architecture & Concepts",
+          "link": "/docs/intro/concepts/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Projects",
+              "link": "/docs/intro/concepts/project/"
+            },
+            {
+              "text": "Stacks",
+              "link": "/docs/intro/concepts/stack/"
+            },
+            {
+              "text": "State and Backends",
+              "link": "/docs/intro/concepts/state/"
+            },
+            {
+              "text": "Resources",
+              "link": "/docs/intro/concepts/resources/"
+            },
+            {
+              "text": "Inputs and Outputs",
+              "link": "/docs/intro/concepts/inputs-outputs/"
+            },
+            {
+              "text": "Configuration",
+              "link": "/docs/intro/concepts/config/"
+            },
+            {
+              "text": "Secrets",
+              "link": "/docs/intro/concepts/secrets/"
+            },
+            {
+              "text": "Assets and Archives",
+              "link": "/docs/intro/concepts/assets-archives/"
+            },
+            {
+              "text": "Function Serialization",
+              "link": "/docs/intro/concepts/function-serialization/"
+            },
+            {
+              "text": "Logging",
+              "link": "/docs/intro/concepts/logging/"
+            },
+            {
+              "text": "Pulumi Architecture",
+              "link": "/docs/intro/concepts/how-pulumi-works/"
+            },
+            {
+              "text": "Programming Model",
+              "link": "/docs/intro/concepts/programming-model/"
+            }
+          ]
+        },
+        {
+          "text": "Pulumi Console",
+          "link": "/docs/intro/console/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Accounts",
+              "link": "/docs/intro/console/accounts/"
+            },
+            {
+              "text": "Organizations",
+              "link": "/docs/intro/console/organizations/"
+            },
+            {
+              "text": "Organization Roles",
+              "link": "/docs/intro/console/organization-roles/"
+            },
+            {
+              "text": "Project and Stack Management",
+              "link": "/docs/intro/console/project-and-stack-management/"
+            },
+            {
+              "text": "Stack Permissions",
+              "link": "/docs/intro/console/stack-permissions/"
+            },
+            {
+              "text": "Teams",
+              "link": "/docs/intro/console/teams/"
+            },
+            {
+              "text": "CI/CD Integration Assistant",
+              "link": "/docs/intro/console/ci-cd-integration-assistant/"
+            },
+            {
+              "text": "Audit Logs",
+              "link": "/docs/intro/console/auditing/"
+            },
+            {
+              "text": "Webhooks",
+              "link": "/docs/intro/console/webhooks/"
+            },
+            {
+              "text": "Deploy with Pulumi Button",
+              "link": "/docs/intro/console/pulumi-button/"
+            }
+          ]
+        },
+        {
+          "text": "Cloud Providers",
+          "link": "/docs/intro/cloud-providers/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "AWS",
+              "link": "/docs/intro/cloud-providers/aws/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "AWS Setup",
+                  "link": "/docs/intro/cloud-providers/aws/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Azure-Native",
+              "link": "/docs/intro/cloud-providers/azure/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Azure Setup",
+                  "link": "/docs/intro/cloud-providers/azure/setup/"
+                },
+                {
+                  "text": "Azure-Native Version Guide",
+                  "link": "/docs/intro/cloud-providers/azure/version-guide/"
+                },
+                {
+                  "text": "Migration from classic Azure to Azure-Native",
+                  "link": "/docs/intro/cloud-providers/azure/from-classic/"
+                }
+              ]
+            },
+            {
+              "text": "Google Cloud Platform (GCP)",
+              "link": "/docs/intro/cloud-providers/gcp/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Google Cloud Platform (GCP) Setup",
+                  "link": "/docs/intro/cloud-providers/gcp/setup/"
+                },
+                {
+                  "text": "Setup Service Account",
+                  "link": "/docs/intro/cloud-providers/gcp/service-account/"
+                }
+              ]
+            },
+            {
+              "text": "Google-Native",
+              "link": "/docs/intro/cloud-providers/google-native/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Google-Native Setup",
+                  "link": "/docs/intro/cloud-providers/google-native/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Kubernetes",
+              "link": "/docs/intro/cloud-providers/kubernetes/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Kubernetes FAQ",
+                  "link": "/docs/intro/cloud-providers/kubernetes/faq/"
+                },
+                {
+                  "text": "Kubernetes Introduction",
+                  "link": "/docs/intro/cloud-providers/kubernetes/introduction/"
+                },
+                {
+                  "text": "Kubernetes Setup",
+                  "link": "/docs/intro/cloud-providers/kubernetes/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Aiven",
+              "link": "/docs/intro/cloud-providers/aiven/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Aiven Setup",
+                  "link": "/docs/intro/cloud-providers/aiven/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Akamai",
+              "link": "/docs/intro/cloud-providers/akamai/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Akamai Setup",
+                  "link": "/docs/intro/cloud-providers/akamai/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Alibaba Cloud",
+              "link": "/docs/intro/cloud-providers/alicloud/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Alibaba Cloud Setup",
+                  "link": "/docs/intro/cloud-providers/alicloud/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Auth0",
+              "link": "/docs/intro/cloud-providers/auth0/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Auth0 Setup",
+                  "link": "/docs/intro/cloud-providers/auth0/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Azure Classic",
+              "link": "/docs/intro/cloud-providers/azure-classic/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Azure Setup",
+                  "link": "/docs/intro/cloud-providers/azure-classic/setup/"
+                }
+              ]
+            },
+            {
+              "text": "AzureAD",
+              "link": "/docs/intro/cloud-providers/azuread/"
+            },
+            {
+              "text": "AzureDevOps",
+              "link": "/docs/intro/cloud-providers/azuredevops/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "AzureDevOps Setup",
+                  "link": "/docs/intro/cloud-providers/azuredevops/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Civo",
+              "link": "/docs/intro/cloud-providers/civo/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Civo Setup",
+                  "link": "/docs/intro/cloud-providers/civo/setup/"
+                }
+              ]
+            },
+            {
+              "text": "cloud-init",
+              "link": "/docs/intro/cloud-providers/cloudinit/"
+            },
+            {
+              "text": "CloudAMQP",
+              "link": "/docs/intro/cloud-providers/cloudamqp/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "CloudAMQP Setup",
+                  "link": "/docs/intro/cloud-providers/cloudamqp/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Cloudflare",
+              "link": "/docs/intro/cloud-providers/cloudflare/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Cloudflare Setup",
+                  "link": "/docs/intro/cloud-providers/cloudflare/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Datadog",
+              "link": "/docs/intro/cloud-providers/datadog/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Datadog Setup",
+                  "link": "/docs/intro/cloud-providers/datadog/setup/"
+                }
+              ]
+            },
+            {
+              "text": "DigitalOcean",
+              "link": "/docs/intro/cloud-providers/digitalocean/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "DigitalOcean Setup",
+                  "link": "/docs/intro/cloud-providers/digitalocean/setup/"
+                }
+              ]
+            },
+            {
+              "text": "DNSimple",
+              "link": "/docs/intro/cloud-providers/dnsimple/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "DNSimple Setup",
+                  "link": "/docs/intro/cloud-providers/dnsimple/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Docker",
+              "link": "/docs/intro/cloud-providers/docker/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Docker Setup",
+                  "link": "/docs/intro/cloud-providers/docker/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Equinix Metal",
+              "link": "/docs/intro/cloud-providers/equinix-metal/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Equinix Metal Setup",
+                  "link": "/docs/intro/cloud-providers/equinix-metal/setup/"
+                }
+              ]
+            },
+            {
+              "text": "F5 BIG-IP",
+              "link": "/docs/intro/cloud-providers/f5bigip/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "F5 BIG-IP Setup",
+                  "link": "/docs/intro/cloud-providers/f5bigip/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Fastly",
+              "link": "/docs/intro/cloud-providers/fastly/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Fastly Setup",
+                  "link": "/docs/intro/cloud-providers/fastly/setup/"
+                }
+              ]
+            },
+            {
+              "text": "GitHub",
+              "link": "/docs/intro/cloud-providers/github/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "GitHub Setup",
+                  "link": "/docs/intro/cloud-providers/github/setup/"
+                }
+              ]
+            },
+            {
+              "text": "GitLab",
+              "link": "/docs/intro/cloud-providers/gitlab/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "GitLab Setup",
+                  "link": "/docs/intro/cloud-providers/gitlab/setup/"
+                }
+              ]
+            },
+            {
+              "text": "HashiCorp Consul",
+              "link": "/docs/intro/cloud-providers/consul/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "HashiCorp Consul Setup",
+                  "link": "/docs/intro/cloud-providers/consul/setup/"
+                }
+              ]
+            },
+            {
+              "text": "HashiCorp Vault",
+              "link": "/docs/intro/cloud-providers/vault/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "HashiCorp Vault Setup",
+                  "link": "/docs/intro/cloud-providers/vault/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Hetzner Cloud",
+              "link": "/docs/intro/cloud-providers/hcloud/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Hetzner Cloud Setup",
+                  "link": "/docs/intro/cloud-providers/hcloud/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Kafka",
+              "link": "/docs/intro/cloud-providers/kafka/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Kafka Setup",
+                  "link": "/docs/intro/cloud-providers/kafka/setup/"
+                }
+              ]
+            },
+            {
+              "text": "libvirt",
+              "link": "/docs/intro/cloud-providers/libvirt/"
+            },
+            {
+              "text": "Linode",
+              "link": "/docs/intro/cloud-providers/linode/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Linode SDK Setup",
+                  "link": "/docs/intro/cloud-providers/linode/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Mailgun",
+              "link": "/docs/intro/cloud-providers/mailgun/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Mailgun Setup",
+                  "link": "/docs/intro/cloud-providers/mailgun/setup/"
+                }
+              ]
+            },
+            {
+              "text": "MongoDB Atlas",
+              "link": "/docs/intro/cloud-providers/mongodbatlas/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "MongoDB Atlas Setup",
+                  "link": "/docs/intro/cloud-providers/mongodbatlas/setup/"
+                }
+              ]
+            },
+            {
+              "text": "MySQL",
+              "link": "/docs/intro/cloud-providers/mysql/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "MySQL Setup",
+                  "link": "/docs/intro/cloud-providers/mysql/setup/"
+                }
+              ]
+            },
+            {
+              "text": "New Relic",
+              "link": "/docs/intro/cloud-providers/newrelic/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "New Relic Setup",
+                  "link": "/docs/intro/cloud-providers/newrelic/setup/"
+                }
+              ]
+            },
+            {
+              "text": "NS1",
+              "link": "/docs/intro/cloud-providers/ns1/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "NS1 Setup",
+                  "link": "/docs/intro/cloud-providers/ns1/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Okta",
+              "link": "/docs/intro/cloud-providers/okta/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Okta Setup",
+                  "link": "/docs/intro/cloud-providers/okta/setup/"
+                }
+              ]
+            },
+            {
+              "text": "OpenStack",
+              "link": "/docs/intro/cloud-providers/openstack/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "OpenStack Setup",
+                  "link": "/docs/intro/cloud-providers/openstack/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Opsgenie",
+              "link": "/docs/intro/cloud-providers/opsgenie/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Opsgenie Setup",
+                  "link": "/docs/intro/cloud-providers/opsgenie/setup/"
+                }
+              ]
+            },
+            {
+              "text": "PagerDuty",
+              "link": "/docs/intro/cloud-providers/pagerduty/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "PagerDuty Setup",
+                  "link": "/docs/intro/cloud-providers/pagerduty/setup/"
+                }
+              ]
+            },
+            {
+              "text": "PostgreSQL",
+              "link": "/docs/intro/cloud-providers/postgresql/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "PostgreSQL Setup",
+                  "link": "/docs/intro/cloud-providers/postgresql/setup/"
+                }
+              ]
+            },
+            {
+              "text": "RabbitMQ",
+              "link": "/docs/intro/cloud-providers/rabbitmq/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "RabbitMQ Setup",
+                  "link": "/docs/intro/cloud-providers/rabbitmq/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Rancher2",
+              "link": "/docs/intro/cloud-providers/rancher2/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Rancher2 Setup",
+                  "link": "/docs/intro/cloud-providers/rancher2/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Random",
+              "link": "/docs/intro/cloud-providers/random/"
+            },
+            {
+              "text": "SignalFx",
+              "link": "/docs/intro/cloud-providers/signalfx/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "SignalFx Setup",
+                  "link": "/docs/intro/cloud-providers/signalfx/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Splunk",
+              "link": "/docs/intro/cloud-providers/splunk/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Splunk Setup",
+                  "link": "/docs/intro/cloud-providers/splunk/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Spotinst",
+              "link": "/docs/intro/cloud-providers/spotinst/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Spotinst Setup",
+                  "link": "/docs/intro/cloud-providers/spotinst/setup/"
+                }
+              ]
+            },
+            {
+              "text": "TLS",
+              "link": "/docs/intro/cloud-providers/tls/"
+            },
+            {
+              "text": "Venafi",
+              "link": "/docs/intro/cloud-providers/venafi/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Venafi Setup",
+                  "link": "/docs/intro/cloud-providers/venafi/setup/"
+                }
+              ]
+            },
+            {
+              "text": "vSphere",
+              "link": "/docs/intro/cloud-providers/vsphere/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "vSphere Setup",
+                  "link": "/docs/intro/cloud-providers/vsphere/setup/"
+                }
+              ]
+            },
+            {
+              "text": "Wavefront",
+              "link": "/docs/intro/cloud-providers/wavefront/",
+              "collapsed": true,
+              "items": [
+                {
+                  "text": "Wavefront Setup",
+                  "link": "/docs/intro/cloud-providers/wavefront/setup/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Languages",
+          "link": "/docs/intro/languages/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Node.js (JavaScript, TypeScript)",
+              "link": "/docs/intro/languages/javascript/"
+            },
+            {
+              "text": "Python",
+              "link": "/docs/intro/languages/python/"
+            },
+            {
+              "text": ".NET Core (C#, VB, F#)",
+              "link": "/docs/intro/languages/dotnet/"
+            },
+            {
+              "text": "Go",
+              "link": "/docs/intro/languages/go/"
+            }
+          ]
+        },
+        {
+          "text": "Pulumi vs. Other",
+          "link": "/docs/intro/vs/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Terraform",
+              "link": "/docs/intro/vs/terraform/"
+            },
+            {
+              "text": "Cloud Templates",
+              "link": "/docs/intro/vs/cloud_templates/"
+            },
+            {
+              "text": "AWS CDK and Troposphere",
+              "link": "/docs/intro/vs/cloud_template_transpilers/"
+            },
+            {
+              "text": "Cloud SDKs",
+              "link": "/docs/intro/vs/cloud_sdks/"
+            },
+            {
+              "text": "Serverless",
+              "link": "/docs/intro/vs/serverless/"
+            },
+            {
+              "text": "Kubernetes YAML",
+              "link": "/docs/intro/vs/k8s_yaml_dsls/"
+            },
+            {
+              "text": "Chef, Puppet, etc.",
+              "link": "/docs/intro/vs/chef_puppet_etc/"
+            },
+            {
+              "text": "Custom Solutions",
+              "link": "/docs/intro/vs/custom/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Reference",
+      "link": "/docs/reference/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "API",
+          "link": "/docs/reference/pkg/"
+        },
+        {
+          "text": "Pulumi CLI",
+          "link": "/docs/reference/cli/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Environment Variables",
+              "link": "/docs/reference/cli/environment-variables/"
+            }
+          ]
+        },
+        {
+          "text": "Project Configuration",
+          "link": "/docs/reference/pulumi-yaml/"
+        },
+        {
+          "text": "Glossary",
+          "link": "/docs/reference/glossary/"
+        }
+      ]
+    },
+    {
+      "text": "Troubleshooting",
+      "link": "/docs/troubleshooting/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "FAQ",
+          "link": "/docs/troubleshooting/faq/"
+        }
+      ]
+    },
+    {
+      "text": "Tutorials",
+      "link": "/docs/tutorials/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "AWS",
+          "link": "/docs/tutorials/aws/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Deploy a Webserver to AWS EC2",
+              "link": "/docs/tutorials/aws/ec2-webserver/"
+            },
+            {
+              "text": "Running Containers on ECS Fargate",
+              "link": "/docs/tutorials/aws/ecs-fargate/"
+            },
+            {
+              "text": "S3 Folder Pulumi Component",
+              "link": "/docs/tutorials/aws/s3-folder-component/"
+            },
+            {
+              "text": "S3 Static Website",
+              "link": "/docs/tutorials/aws/s3-website/"
+            },
+            {
+              "text": "Serverless App Using API Gateways and Lambda",
+              "link": "/docs/tutorials/aws/rest-api/"
+            },
+            {
+              "text": "Video Thumbnailer with AWS Lambda and Fargate",
+              "link": "/docs/tutorials/aws/video-thumbnailer/"
+            }
+          ]
+        },
+        {
+          "text": "Azure",
+          "link": "/docs/tutorials/azure/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Deploy to Azure Container Instance (ACI)",
+              "link": "/docs/tutorials/azure/container-webserver/"
+            }
+          ]
+        },
+        {
+          "text": "Cloud Framework (Preview)",
+          "link": "/docs/tutorials/cloudfx/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Build & Deploy Docker to AWS or Azure",
+              "link": "/docs/tutorials/cloudfx/service/"
+            },
+            {
+              "text": "Multi-Cloud Containers and Serverless",
+              "link": "/docs/tutorials/cloudfx/thumbnailer/"
+            },
+            {
+              "text": "Serverless REST APIs with DynamoDB",
+              "link": "/docs/tutorials/cloudfx/rest-api/"
+            }
+          ]
+        },
+        {
+          "text": "Google Cloud",
+          "link": "/docs/tutorials/gcp/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Web Server Virtual Machine Instance on GCE",
+              "link": "/docs/tutorials/gcp/gce-webserver/"
+            }
+          ]
+        },
+        {
+          "text": "Kubernetes",
+          "link": "/docs/tutorials/kubernetes/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Azure Kubernetes Service (AKS) - Hello World!",
+              "link": "/docs/tutorials/kubernetes/aks/"
+            },
+            {
+              "text": "Deploy NGINX to a Kubernetes Cluster",
+              "link": "/docs/tutorials/kubernetes/exposed-deployment/"
+            },
+            {
+              "text": "ECS for Kubernetes (EKS) - Hello World!",
+              "link": "/docs/tutorials/kubernetes/eks/"
+            },
+            {
+              "text": "EKS - Migrating Node Groups with Zero Downtime",
+              "link": "/docs/tutorials/kubernetes/eks-migrate-nodegroups/"
+            },
+            {
+              "text": "Gated Kubernetes Deployments with Prometheus",
+              "link": "/docs/tutorials/kubernetes/p8s-rollout/"
+            },
+            {
+              "text": "Google Kubernetes Engine (GKE) Tutorial",
+              "link": "/docs/tutorials/kubernetes/gke/"
+            },
+            {
+              "text": "Guestbook App with Redis and Nginx",
+              "link": "/docs/tutorials/kubernetes/guestbook/"
+            },
+            {
+              "text": "Kubernetes Stateless App Deployment",
+              "link": "/docs/tutorials/kubernetes/stateless-app/"
+            },
+            {
+              "text": "Kubernetes WordPress Helm Chart",
+              "link": "/docs/tutorials/kubernetes/wordpress-chart/"
+            },
+            {
+              "text": "Kubernetes: Create, Update, and Destroy",
+              "link": "/docs/tutorials/kubernetes/configmap-rollout/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "User Guides",
+      "link": "/docs/guides/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Adopting Pulumi",
+          "link": "/docs/guides/adopting/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Importing Infrastructure",
+              "link": "/docs/guides/adopting/import/"
+            },
+            {
+              "text": "From Terraform",
+              "link": "/docs/guides/adopting/from_terraform/"
+            },
+            {
+              "text": "From AWS CloudFormation",
+              "link": "/docs/guides/adopting/from_aws/"
+            },
+            {
+              "text": "From Azure Resource Manager (ARM)",
+              "link": "/docs/guides/adopting/from_azure/"
+            },
+            {
+              "text": "From Kubernetes or Helm YAML",
+              "link": "/docs/guides/adopting/from_kubernetes/"
+            }
+          ]
+        },
+        {
+          "text": "Automation API",
+          "link": "/docs/guides/automation-api/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Automation API Concepts",
+              "link": "/docs/guides/automation-api/concepts-terminology/"
+            },
+            {
+              "text": "Getting Started with Automation API",
+              "link": "/docs/guides/automation-api/getting-started-automation-api/"
+            }
+          ]
+        },
+        {
+          "text": "Continuous Delivery",
+          "link": "/docs/guides/continuous-delivery/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "AWS Code Services",
+              "link": "/docs/guides/continuous-delivery/aws-code-services/"
+            },
+            {
+              "text": "Azure DevOps",
+              "link": "/docs/guides/continuous-delivery/azure-devops/"
+            },
+            {
+              "text": "CircleCI",
+              "link": "/docs/guides/continuous-delivery/circleci/"
+            },
+            {
+              "text": "Codefresh",
+              "link": "/docs/guides/continuous-delivery/codefresh/"
+            },
+            {
+              "text": "GitLab CI",
+              "link": "/docs/guides/continuous-delivery/gitlab-ci/"
+            },
+            {
+              "text": "Google Cloud Build",
+              "link": "/docs/guides/continuous-delivery/google-cloud-build/"
+            },
+            {
+              "text": "Jenkins Pipeline",
+              "link": "/docs/guides/continuous-delivery/jenkins/"
+            },
+            {
+              "text": "JetBrains TeamCity",
+              "link": "/docs/guides/continuous-delivery/teamcity/"
+            },
+            {
+              "text": "Octopus Deploy",
+              "link": "/docs/guides/continuous-delivery/octopus-deploy/"
+            },
+            {
+              "text": "Pulumi GitHub Actions",
+              "link": "/docs/guides/continuous-delivery/github-actions/"
+            },
+            {
+              "text": "Pulumi GitHub App",
+              "link": "/docs/guides/continuous-delivery/github-app/"
+            },
+            {
+              "text": "Pulumi GitLab Integration",
+              "link": "/docs/guides/continuous-delivery/gitlab-app/"
+            },
+            {
+              "text": "Pulumi Kubernetes Operator",
+              "link": "/docs/guides/continuous-delivery/pulumi-kubernetes-operator/"
+            },
+            {
+              "text": "Spinnaker",
+              "link": "/docs/guides/continuous-delivery/spinnaker/"
+            },
+            {
+              "text": "Travis CI",
+              "link": "/docs/guides/continuous-delivery/travis/"
+            },
+            {
+              "text": "Other",
+              "link": "/docs/guides/continuous-delivery/other/"
+            },
+            {
+              "text": "Troubleshooting Pulumi in CI",
+              "link": "/docs/guides/continuous-delivery/troubleshooting-guide/"
+            }
+          ]
+        },
+        {
+          "text": "Policy as Code (\"CrossGuard\")",
+          "link": "/docs/guides/crossguard/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Core Concepts",
+              "link": "/docs/guides/crossguard/core-concepts/"
+            },
+            {
+              "text": "AWSGuard",
+              "link": "/docs/guides/crossguard/awsguard/"
+            },
+            {
+              "text": "Configuration",
+              "link": "/docs/guides/crossguard/configuration/"
+            },
+            {
+              "text": "Best Practices",
+              "link": "/docs/guides/crossguard/best-practices/"
+            },
+            {
+              "text": "Frequently Asked Questions",
+              "link": "/docs/guides/crossguard/faq/"
+            }
+          ]
+        },
+        {
+          "text": "Pulumi Packages",
+          "link": "/docs/guides/pulumi-packages/"
+        },
+        {
+          "text": "Testing",
+          "link": "/docs/guides/testing/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Unit Testing",
+              "link": "/docs/guides/testing/unit/"
+            },
+            {
+              "text": "Property Testing",
+              "link": "/docs/guides/testing/property-testing/"
+            },
+            {
+              "text": "Integration Testing",
+              "link": "/docs/guides/testing/integration/"
+            }
+          ]
+        },
+        {
+          "text": "Organizing Projects and Stacks",
+          "link": "/docs/guides/organizing-projects-stacks/"
+        },
+        {
+          "text": "SAML Single Sign-on (SSO)",
+          "link": "/docs/guides/saml/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Single Sign-on with SAML (SSO)",
+              "link": "/docs/guides/saml/sso/"
+            },
+            {
+              "text": "Azure Active Directory",
+              "link": "/docs/guides/saml/aad/"
+            },
+            {
+              "text": "G Suite (Google)",
+              "link": "/docs/guides/saml/gsuite/"
+            },
+            {
+              "text": "Okta",
+              "link": "/docs/guides/saml/okta/"
+            },
+            {
+              "text": "OneLogin",
+              "link": "/docs/guides/saml/onelogin/"
+            }
+          ]
+        },
+        {
+          "text": "SCIM 2.0 Integration",
+          "link": "/docs/guides/scim/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Configuring SCIM in Azure Active Directory",
+              "link": "/docs/guides/scim/azuread/"
+            },
+            {
+              "text": "Configuring SCIM in Okta",
+              "link": "/docs/guides/scim/okta/"
+            },
+            {
+              "text": "SCIM FAQ",
+              "link": "/docs/guides/scim/faq/"
+            }
+          ]
+        },
+        {
+          "text": "Self-Hosted Pulumi Service",
+          "link": "/docs/guides/self-hosted/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Pulumi API",
+              "link": "/docs/guides/self-hosted/api/"
+            },
+            {
+              "text": "Pulumi Console",
+              "link": "/docs/guides/self-hosted/console/"
+            },
+            {
+              "text": "Enabling SAML SSO",
+              "link": "/docs/guides/self-hosted/saml-sso/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "How to use Pulumi with AWS",
+      "link": "/docs/aws/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Create an AWS Elastic Container Registry (ECR) service",
+          "link": "/docs/aws/ecr/"
+        },
+        {
+          "text": "Create an AWS Identity and Access Management (IAM) service",
+          "link": "/docs/aws/iam/"
+        },
+        {
+          "text": "Create an AWS Simple Notification Service (SNS)",
+          "link": "/docs/aws/sns/"
+        },
+        {
+          "text": "How to create an AWS Athena data service with Pulumi",
+          "link": "/docs/aws/athena/"
+        },
+        {
+          "text": "How to create an AWS CloudWatch monitoring service",
+          "link": "/docs/aws/cloudwatch/"
+        },
+        {
+          "text": "How to create an AWS DynamoDB data service with Pulumi",
+          "link": "/docs/aws/dynamodb/"
+        },
+        {
+          "text": "How to create an AWS Kinesis data service with Pulumi",
+          "link": "/docs/aws/kinesis/"
+        },
+        {
+          "text": "How to create an AWS S3 bucket with Pulumi",
+          "link": "/docs/aws/s3/"
+        },
+        {
+          "text": "How to create an AWS Simple Queue Service (SQS) with Pulumi",
+          "link": "/docs/aws/sqs/"
+        },
+        {
+          "text": "How to create AWS EC2 instances with Pulumi",
+          "link": "/docs/aws/ec2/"
+        }
+      ]
+    }
+  ],
+  "/blog/": [
+    {
+      "text": "全部文章",
+      "link": "/blog/"
+    },
+    {
+      "text": "2021 年",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Testable IAM Policy Documents",
+          "link": "/blog/testable-iam-policy-documents/"
+        },
+        {
+          "text": "Kenshoo Migrates to AWS with Pulumi",
+          "link": "/blog/kenshoo-migrates-to-aws-with-pulumi/"
+        },
+        {
+          "text": "Cloud Engineering: The Future Is Now",
+          "link": "/blog/cloud-engineering-the-future-is-now/"
+        },
+        {
+          "text": "Announcing Pulumi 3.0",
+          "link": "/blog/pulumi-3-0/"
+        },
+        {
+          "text": "Model and program the cloud with Pulumi native providers",
+          "link": "/blog/pulumiup-native-providers/"
+        },
+        {
+          "text": "Google Cloud Native provider: full coverage of Google Cloud",
+          "link": "/blog/pulumiup-google-native-provider/"
+        },
+        {
+          "text": "Introducing Pulumi Packages and multi-language Components",
+          "link": "/blog/pulumiup-pulumi-packages-multi-language-components/"
+        },
+        {
+          "text": "Build your perfect interface for the cloud: Automation API",
+          "link": "/blog/pulumiup-automation-api-ga/"
+        },
+        {
+          "text": "Unify app and infra delivery with Pulumi's CI/CD Assistant",
+          "link": "/blog/pulumiup-ci-cd-assistant-all-plans/"
+        },
+        {
+          "text": "Easily bring your team to Pulumi with SAML SSO and SCIM",
+          "link": "/blog/pulumiup-bring-your-whole-team-to-pulumi/"
+        },
+        {
+          "text": "PulumiUP: the Event for Cloud Engineers",
+          "link": "/blog/pulumiup/"
+        },
+        {
+          "text": "Pulumi Interstellar",
+          "link": "/blog/pulumi-interstellar/"
+        },
+        {
+          "text": "Keeping Your Secrets Secret",
+          "link": "/blog/keeping-your-secrets-secret/"
+        },
+        {
+          "text": "Data Science in the Cloud",
+          "link": "/blog/data-science-in-the-cloud/"
+        },
+        {
+          "text": "Empower Your Team with Policy as Code",
+          "link": "/blog/take-control-with-pac/"
+        },
+        {
+          "text": "Automate Your Infrastructure with Automation API and C#",
+          "link": "/blog/automation-api-dotnet/"
+        },
+        {
+          "text": "Full Coverage of Azure Resources with Azure-Native",
+          "link": "/blog/full-coverage-of-azure-resources-with-azure-native/"
+        },
+        {
+          "text": "Supercharging our GitHub Action with the Automation API",
+          "link": "/blog/supercharging-our-github-action-with-the-pulumi-automation-api/"
+        },
+        {
+          "text": "Observability with Infrastructure as Code",
+          "link": "/blog/observability-with-infrastructure-as-code/"
+        },
+        {
+          "text": "Zero Downtime InfluxDB Migration with Pulumi and Aiven",
+          "link": "/blog/pulumi-with-aiven-for-influxdb/"
+        },
+        {
+          "text": "Easily bring your team to Pulumi with SAML SSO and SCIM",
+          "link": "/blog/easily-bring-your-team-to-pulumi/"
+        },
+        {
+          "text": "Keep your secrets secure, by default",
+          "link": "/blog/keep-your-secrets-secure-by-default/"
+        },
+        {
+          "text": "How to Build a Container Registry",
+          "link": "/blog/how-to-registries/"
+        },
+        {
+          "text": "Automate Your Infrastructure with Automation API and Python",
+          "link": "/blog/automation-api-python/"
+        },
+        {
+          "text": "Create Amazon EKS clusters in your favorite language",
+          "link": "/blog/create-eks-clusters-in-your-favorite-language/"
+        },
+        {
+          "text": "Building a Development Environment for Cloud Engineering",
+          "link": "/blog/configuring-your-dev-environment/"
+        },
+        {
+          "text": "Easily Create and Manage AWS EKS Kubernetes Clusters",
+          "link": "/blog/easily-create-and-manage-aws-eks-kubernetes-clusters-with-pulumi/"
+        },
+        {
+          "text": "Reduce Cloud Costs with EC2 ARM Instances",
+          "link": "/blog/reduce-cloud-costs-with-ARM/"
+        },
+        {
+          "text": "CI/CD Pipelines for Kubernetes Apps with Pulumi & Codefresh",
+          "link": "/blog/cicd-pipelines-with-codefresh-and-pulumi/"
+        },
+        {
+          "text": "Automation API: Supercharged Cloud Tooling",
+          "link": "/blog/automation-api-supercharged-cloud-tooling/"
+        },
+        {
+          "text": "Upcoming Workshops and Events",
+          "link": "/blog/upcoming-events-2021-jan-march/"
+        },
+        {
+          "text": "Pulumi is SOC 2 Certified",
+          "link": "/blog/pulumis-soc-2-milestone/"
+        }
+      ]
+    },
+    {
+      "text": "2020 年",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Announcing Cross-Language Enum Support",
+          "link": "/blog/announcing-enum-support/"
+        },
+        {
+          "text": "Infrastructure CI/CD With Github Actions and Pulumi",
+          "link": "/blog/infrastructure-ci-cd-with-github-actions-and-pulumi/"
+        },
+        {
+          "text": "It’s Time to Embrace Kubernetes! Really? (Part 2)",
+          "link": "/blog/embrace-kubernetes-part2/"
+        },
+        {
+          "text": "It’s Time to Embrace Kubernetes! Really? (Part 1)",
+          "link": "/blog/embrace-kubernetes-part1/"
+        },
+        {
+          "text": "Build and publish container images to any cloud with Infrastructure as Code",
+          "link": "/blog/build-publish-containers-iac/"
+        },
+        {
+          "text": "re:Invent 2020 EKS Feature Releases",
+          "link": "/blog/reinvent-2020-eks-announcements/"
+        },
+        {
+          "text": "Get Up and Running with Azure Synapse and Pulumi",
+          "link": "/blog/get-up-and-running-with-azure-synapse-and-pulumi/"
+        },
+        {
+          "text": "Getting Started with Amazon EKS Distro & Pulumi",
+          "link": "/blog/amazon-eks-distro/"
+        },
+        {
+          "text": "Pulumi container images now available on Amazon ECR Public",
+          "link": "/blog/amazon-ecr-public/"
+        },
+        {
+          "text": "Running Container Images in AWS Lambda",
+          "link": "/blog/aws-lambda-container-support/"
+        },
+        {
+          "text": "Pulumi Import: Generate IaC for Existing Cloud Resources",
+          "link": "/blog/pulumi-import-generate-iac-for-existing-cloud-resources/"
+        },
+        {
+          "text": "Orchestrating Cloud Workflows with Automation API",
+          "link": "/blog/automation-api-workflow/"
+        },
+        {
+          "text": "Build Self-Service Cloud Infrastructure with Automation API ",
+          "link": "/blog/automation-api-as-platform/"
+        },
+        {
+          "text": "Deploying Minecraft on Azure",
+          "link": "/blog/deploying-minecraft-on-azure/"
+        },
+        {
+          "text": "Improved Pulumi Previews",
+          "link": "/blog/improved-preview-experience/"
+        },
+        {
+          "text": "Policy as Code for Any Cloud Provider",
+          "link": "/blog/multicloud-policy-as-code/"
+        },
+        {
+          "text": "Pulumi raises Series B to build the future of Cloud Engineering",
+          "link": "/blog/series-b/"
+        },
+        {
+          "text": "Cloud Engineering Summit Reloaded",
+          "link": "/blog/ces-reloaded/"
+        },
+        {
+          "text": "The Pulumi Automation API - The Next Quantum Leap in IaC",
+          "link": "/blog/automation-api/"
+        },
+        {
+          "text": "The Past, Present, and Future of Cloud Engineering",
+          "link": "/blog/future-of-cloud-engineering/"
+        },
+        {
+          "text": "Avoiding Kubernetes Anti-Patterns",
+          "link": "/blog/kubernetes-anti-patterns/"
+        },
+        {
+          "text": "Credijusto Manages Authentication with Auth0 and Pulumi",
+          "link": "/blog/pulumi-auth0/"
+        },
+        {
+          "text": "Announcing Next Generation Pulumi Azure Provider",
+          "link": "/blog/announcing-nextgen-azure-provider/"
+        },
+        {
+          "text": "Reflections of a Pulumi Intern",
+          "link": "/blog/reflections-of-a-pulumi-intern/"
+        },
+        {
+          "text": "Switching the application stack from PERN to MERN",
+          "link": "/blog/switching-the-application-stack-from-pern-to-mern/"
+        },
+        {
+          "text": "Zephyr's Summer Intern Experience with Pulumi",
+          "link": "/blog/zephyrs-summer-intern-experience-with-pulumi/"
+        },
+        {
+          "text": "The Pulumi Intern Experience",
+          "link": "/blog/the-pulumi-intern-experience/"
+        },
+        {
+          "text": "Migrating a cloud application to Kubernetes",
+          "link": "/blog/migrating-a-cloud-application-to-kubernetes/"
+        },
+        {
+          "text": "Deploying an OAuth Server for Netlify's CMS",
+          "link": "/blog/deploying-the-infrastructure-of-oauth-server-for-cms-app/"
+        },
+        {
+          "text": "Deploying a PERN stack application to AWS",
+          "link": "/blog/deploying-a-pern-stack-application-to-aws/"
+        },
+        {
+          "text": "Deploying Netlify CMS on AWS with Pulumi",
+          "link": "/blog/deploying-netlify-cms-on-aws/"
+        },
+        {
+          "text": "Creating and Deploying a Django application to AWS",
+          "link": "/blog/deploying-a-django-application-to-aws/"
+        },
+        {
+          "text": "Announcing Python Tooling Improvements",
+          "link": "/blog/announcing-python-tooling-improvements/"
+        },
+        {
+          "text": "Amp-up GitLab Merge Requests With Pulumi",
+          "link": "/blog/gitlab-project-integration/"
+        },
+        {
+          "text": "Deploying a MySQL schema using Dynamic Providers",
+          "link": "/blog/deploying-mysql-schemas-using-dynamic-providers/"
+        },
+        {
+          "text": "How Pinpoint Manages Kubernetes Costs and Deployments",
+          "link": "/blog/pinpoint/"
+        },
+        {
+          "text": "Authoring CrossGuard Policy with Open Policy Agent (OPA)",
+          "link": "/blog/opa-support-for-crossguard/"
+        },
+        {
+          "text": "Creating a Python AWS Application Using Flask and Redis",
+          "link": "/blog/creating-a-python-aws-application-using-flask-and-redis/"
+        },
+        {
+          "text": "Introducing crd2pulumi: Typed CustomResources for Kubernetes",
+          "link": "/blog/introducing-crd2pulumi/"
+        },
+        {
+          "text": "Introducing kube2pulumi: No More YAML",
+          "link": "/blog/introducing-kube2pulumi/"
+        },
+        {
+          "text": "Announcing New Pulumi Open Source Projects for Kubernetes",
+          "link": "/blog/new-kubernetes-superpowers/"
+        },
+        {
+          "text": "Introducing the Pulumi Kubernetes Operator",
+          "link": "/blog/pulumi-kubernetes-operator/"
+        },
+        {
+          "text": "Getting Started With Kubernetes: Day 2",
+          "link": "/blog/getting-started-with-k8s-part6/"
+        },
+        {
+          "text": "Rotating Secret Providers",
+          "link": "/blog/rotating-secret-providers/"
+        },
+        {
+          "text": "Getting Started With Kubernetes: Networking",
+          "link": "/blog/getting-started-with-k8s-part5/"
+        },
+        {
+          "text": "Getting Started with Kubernetes: Stateful Applications",
+          "link": "/blog/getting-started-with-k8s-part4/"
+        },
+        {
+          "text": "Deploy a Serverless RabbitMQ Cluster on Azure with .NET",
+          "link": "/blog/rabbitMQ-azure/"
+        },
+        {
+          "text": "Build a Pulumi VS Code Devcontainer Environment",
+          "link": "/blog/vscode-devcontainers/"
+        },
+        {
+          "text": "Getting Started With Kubernetes: Advanced Deployment",
+          "link": "/blog/getting-started-with-k8s-part3/"
+        },
+        {
+          "text": "Announcing Kustomize Support",
+          "link": "/blog/announcing-kustomize-support/"
+        },
+        {
+          "text": "Getting Started With Kubernetes: Application Basics",
+          "link": "/blog/getting-started-with-k8s-part2/"
+        },
+        {
+          "text": "Introducing New Slimmer Docker Images",
+          "link": "/blog/introducing-new-docker-images/"
+        },
+        {
+          "text": "Getting Started With Kubernetes: Clusters and Nodes",
+          "link": "/blog/getting-started-with-k8s-part1/"
+        },
+        {
+          "text": "Unlocking Spinnaker With Pulumi",
+          "link": "/blog/unlocking-spinnaker-with-pulumi/"
+        },
+        {
+          "text": "Using Amazon Elastic File System (EFS) with AWS Lambda",
+          "link": "/blog/aws-lambda-efs/"
+        },
+        {
+          "text": "Policy as Code with Python",
+          "link": "/blog/python-for-pac/"
+        },
+        {
+          "text": "Unit Testing Assets",
+          "link": "/blog/unit-testing-assets/"
+        },
+        {
+          "text": "Building Jamstack Infrastructure With Pulumi",
+          "link": "/blog/jamstack-with-pulumi/"
+        },
+        {
+          "text": "What's new in Pulumi 2.0 for Kubernetes",
+          "link": "/blog/whats-new-k8s-2.0/"
+        },
+        {
+          "text": "Winning with Pulumi Superpowers and Kubernetes",
+          "link": "/blog/kubernetes-is-better-with-pulumi/"
+        },
+        {
+          "text": "Access Control for Pods on Amazon EKS",
+          "link": "/blog/eks-oidc/"
+        },
+        {
+          "text": "Pulumi Wins 2020 Gartner Cool Vendor Award",
+          "link": "/blog/gartner-cool-vendor-award/"
+        },
+        {
+          "text": "At Scale Infrastructure Testing With Pulumi",
+          "link": "/blog/infrastructure-testing-got-better/"
+        },
+        {
+          "text": "Benefits of Policy as Code",
+          "link": "/blog/benefits-of-policy-as-code/"
+        },
+        {
+          "text": "Unit Testing Cloud Deployments with .NET",
+          "link": "/blog/unit-testing-cloud-deployments-with-dotnet/"
+        },
+        {
+          "text": "Welcoming Go to the Pulumi Family",
+          "link": "/blog/go-support-pulumi-2-0/"
+        },
+        {
+          "text": "Managing AWS Credentials on CI/CD - Part 3",
+          "link": "/blog/managing-aws-credentials-on-cicd-part-3/"
+        },
+        {
+          "text": "Architecture as Code: Kubernetes",
+          "link": "/blog/architecture-as-code-kubernetes/"
+        },
+        {
+          "text": "Peace of Mind with Cloud Secret Providers",
+          "link": "/blog/peace-of-mind-with-cloud-secret-providers/"
+        },
+        {
+          "text": "New Policy as Code Capabilities with CrossGuard",
+          "link": "/blog/crossguard-2-0/"
+        },
+        {
+          "text": "Supporting Kubernetes with Faster, Easier Test Environments",
+          "link": "/blog/supporting-kubernetes-with-pulumi/"
+        },
+        {
+          "text": "Architecture as Code: Serverless",
+          "link": "/blog/architecture-as-code-serverless/"
+        },
+        {
+          "text": "Announcing Pulumi 2.0, Now with Superpowers",
+          "link": "/blog/pulumi-2-0/"
+        },
+        {
+          "text": "Deploy Kubernetes and Applications with Go",
+          "link": "/blog/deploy-kubernetes-and-apps-with-go/"
+        },
+        {
+          "text": "Controlling AWS Costs with Pulumi and AWS Lambda",
+          "link": "/blog/controlling-aws-costs-with-lambda-and-pulumi/"
+        },
+        {
+          "text": "Architecture as Code: Microservices",
+          "link": "/blog/architecture-as-code-microservices/"
+        },
+        {
+          "text": "Automatically Enforcing AWS Resource Tagging Policies",
+          "link": "/blog/automatically-enforcing-aws-resource-tagging-policies/"
+        },
+        {
+          "text": "Resource Oriented Documentation",
+          "link": "/blog/resource-oriented-documentation-blog/"
+        },
+        {
+          "text": "Life of a Pulumi Intern",
+          "link": "/blog/life-of-a-pulumi-intern/"
+        },
+        {
+          "text": "Architecture as Code: Virtual Machines",
+          "link": "/blog/architecture-as-code-vm/"
+        },
+        {
+          "text": "Refactoring Pulumi Code with `aliases`",
+          "link": "/blog/cumundi-guest-post/"
+        },
+        {
+          "text": "Managing AWS Credentials on CI/CD - Part 2",
+          "link": "/blog/managing-aws-credentials-on-cicd-part-2/"
+        },
+        {
+          "text": "Unit Testing Infrastructure",
+          "link": "/blog/unit-test-infrastructure/"
+        },
+        {
+          "text": "Architecture as Code",
+          "link": "/blog/architecture-as-code-intro/"
+        },
+        {
+          "text": "Pulumi’s Coronavirus Plan",
+          "link": "/blog/coronavirus-plan/"
+        },
+        {
+          "text": "Announcing Pulumi Azure Provider 2.0",
+          "link": "/blog/pulumi-azure-2-0/"
+        },
+        {
+          "text": "Managing AWS Credentials on CI/CD",
+          "link": "/blog/managing-aws-credentials-on-cicd-part-1/"
+        },
+        {
+          "text": "An Update on our Roadmap",
+          "link": "/blog/pulumi-2020-update/"
+        },
+        {
+          "text": "Test and Optimize Elasticsearch with Pulumi",
+          "link": "/blog/bigdata-boutique-guest-post/"
+        },
+        {
+          "text": "Generate Kubernetes YAML with Familiar Programming Languages",
+          "link": "/blog/kubernetes-yaml-generation/"
+        },
+        {
+          "text": "Pulumi Console Improvements, February 2020",
+          "link": "/blog/pulumi-service-improvements_02-2020/"
+        },
+        {
+          "text": "Modern Cloud Infrastructure in Go - The Road to 2.0",
+          "link": "/blog/go-sdk-road-to-2/"
+        },
+        {
+          "text": "Scheduling Serverless",
+          "link": "/blog/scheduling-serverless/"
+        },
+        {
+          "text": "Auditing Your Organization's Infrastructure as Code Activity",
+          "link": "/blog/auditing-your-organizations-infrastructure-as-code-activity/"
+        },
+        {
+          "text": "Manage Any Infrastructure with Policy as Code",
+          "link": "/blog/manage-infrastructure-with-pac/"
+        },
+        {
+          "text": "Intro to AWS Serverless Step Functions",
+          "link": "/blog/intro-to-step-functions/"
+        },
+        {
+          "text": "Getting Started With PaC",
+          "link": "/blog/getting-started-with-pac/"
+        },
+        {
+          "text": "Google Cloud Run: Serverless Containers",
+          "link": "/blog/google-cloud-run-serverless-containers/"
+        },
+        {
+          "text": "AWS Serverless Analytics",
+          "link": "/blog/aws-serverless-analytics/"
+        },
+        {
+          "text": "Dynamic Providers",
+          "link": "/blog/dynamic-providers/"
+        },
+        {
+          "text": "Managing AWS Containers with Pulumi",
+          "link": "/blog/managing-containers-on-aws-with-pulumi/"
+        }
+      ]
+    },
+    {
+      "text": "2019 年",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "2019 Year at a Glance",
+          "link": "/blog/2019-year-at-a-glance/"
+        },
+        {
+          "text": "Provisioned Concurrency: Avoiding Cold Starts in AWS Lambda",
+          "link": "/blog/aws-lambda-provisioned-concurrency-no-cold-starts/"
+        },
+        {
+          "text": "Enforcing Different Kinds of Policies for Cloud Resources",
+          "link": "/blog/enforcing-different-kinds-of-policies-for-cloud-resources/"
+        },
+        {
+          "text": "Managing Kubernetes Infrastructure with .NET and Pulumi",
+          "link": "/blog/managing-kubernetes-infrastructure-with-dotnet-and-pulumi/"
+        },
+        {
+          "text": "AWS EKS - How to Scale Your Cluster",
+          "link": "/blog/aws-eks-managed-nodes-fargate/"
+        },
+        {
+          "text": "Running AWS IAM Access Analyzer at Deployment Time",
+          "link": "/blog/aws-iam-access-analyzer-and-crossguard/"
+        },
+        {
+          "text": "Announcing CrossGuard Preview",
+          "link": "/blog/announcing-crossguard-preview/"
+        },
+        {
+          "text": "Pulumi 2.0 Roadmap",
+          "link": "/blog/pulumi-2-0-roadmap/"
+        },
+        {
+          "text": "Pulumi Watch: Fast Inner Loop Development for Infrastructure",
+          "link": "/blog/pulumi-watch-mode-fast-inner-loop-development-for-cloud-infrastructure/"
+        },
+        {
+          "text": "Pulumi Sweeps into KubeCon",
+          "link": "/blog/kubecon-review/"
+        },
+        {
+          "text": "Inside Crosswalk for Kubernetes",
+          "link": "/blog/inside-crosswalk-for-kubernetes/"
+        },
+        {
+          "text": "Introducing Pulumi Query for Kubernetes",
+          "link": "/blog/query-kubernetes/"
+        },
+        {
+          "text": "A Year of Helping Build Production-Ready Kubernetes",
+          "link": "/blog/crosswalk-kubernetes/"
+        },
+        {
+          "text": "Introducing kx: Kubernetes for Everyone",
+          "link": "/blog/introducing-kx/"
+        },
+        {
+          "text": "Infrastructure as Code with .NET and Pulumi",
+          "link": "/blog/dotnet-preview/"
+        },
+        {
+          "text": "Pulumi 💜 .NET Core",
+          "link": "/blog/pulumi-dotnet-core/"
+        },
+        {
+          "text": "Three Infrastructure as Code Blog Posts You Should Read",
+          "link": "/blog/pulumi-bloggers-oct-2019/"
+        },
+        {
+          "text": "Continuous Delivery on Octopus Deploy using Pulumi",
+          "link": "/blog/deploying-with-octopus-and-pulumi/"
+        },
+        {
+          "text": "Architect AWS Application Infrastructure",
+          "link": "/blog/architect-aws-application-infra-with-pulumi-stack-references/"
+        },
+        {
+          "text": "Azure Functions on Kubernetes with KEDA",
+          "link": "/blog/deploy-a-function-app-with-keda/"
+        },
+        {
+          "text": "Manage DigitalOcean Kubernetes Clusters and Workloads",
+          "link": "/blog/manage-digitalocean-kubernetes-clusters-and-workloads/"
+        },
+        {
+          "text": "How To Build Globally Distributed Apps with Azure Cosmos DB",
+          "link": "/blog/how-to-build-globally-distributed-applications-with-azure-cosmos-db-and-pulumi/"
+        },
+        {
+          "text": "Run Your Own RSS Server on AWS with Pulumi",
+          "link": "/blog/run-your-own-rss-server/"
+        },
+        {
+          "text": "Infrastructure as Code Resource Naming",
+          "link": "/blog/infrastructure-as-code-resource-naming/"
+        },
+        {
+          "text": "Pulumi 1.0",
+          "link": "/blog/pulumi-1-0/"
+        },
+        {
+          "text": "Ten Pearls With Azure Functions in Pulumi",
+          "link": "/blog/ten-pearls-with-azure-functions-in-pulumi/"
+        },
+        {
+          "text": "GitHub & Pulumi Join Forces To Ensure Pulumi Tokens Are Safe",
+          "link": "/blog/github-token-scanning-service/"
+        },
+        {
+          "text": "Adopting Existing Cloud Resources into Pulumi",
+          "link": "/blog/adopting-existing-cloud-resources-into-pulumi/"
+        },
+        {
+          "text": "Multicloud Kubernetes: Running Apps Across EKS, AKS, and GKE",
+          "link": "/blog/multicloud-app/"
+        },
+        {
+          "text": "7 Ways to Deal with Application Secrets in Azure",
+          "link": "/blog/7-ways-to-deal-with-application-secrets-in-azure/"
+        },
+        {
+          "text": "Day 2 Kubernetes: Migrate EKS Node Groups with Zero Downtime",
+          "link": "/blog/day-2-kubernetes-migrating-eks-nodegroups-with-zero-downtime/"
+        },
+        {
+          "text": "Getting Started on DigitalOcean with Pulumi",
+          "link": "/blog/getting-started-on-digitalocean-with-pulumi/"
+        },
+        {
+          "text": "Pulumi Meetup: APIs, Custom Resources and GitHub Webhooks",
+          "link": "/blog/pulumi-meetup-recap-apis-custom-resources-and-github-webhooks/"
+        },
+        {
+          "text": "Persisting Kubernetes workloads with Amazon EFS CSI volumes",
+          "link": "/blog/persisting-kubernetes-workloads-with-amazon-efscsi-volumes-using-pulumi-sdks/"
+        },
+        {
+          "text": "Unit Testing Your Infrastructure with Node.js and Mocha",
+          "link": "/blog/unit-testing-infrastructure-in-nodejs-and-mocha/"
+        },
+        {
+          "text": "Kubernetes Ingress with AWS ALB Ingress Controller",
+          "link": "/blog/kubernetes-ingress-with-aws-alb-ingress-controller-and-pulumi-crosswalk/"
+        },
+        {
+          "text": "Globally-distributed Serverless App in 100 Lines of Code",
+          "link": "/blog/globally-distributed-serverless-application-in-100-lines-of-code-infrastructure-included/"
+        },
+        {
+          "text": "Hosting a Static Website on Azure with Pulumi",
+          "link": "/blog/hosting-a-static-website-on-azure-with-pulumi/"
+        },
+        {
+          "text": "ECS vs Fargate vs EKS: The Lowdown on Containers in AWS",
+          "link": "/blog/running-containers-in-aws-the-lowdown-ecs-fargate-and-eks/"
+        },
+        {
+          "text": "Building and Publishing Docker Images to an ECR Repository",
+          "link": "/blog/building-and-publishing-docker-images-to-a-private-amazon-ecr-repository/"
+        },
+        {
+          "text": "Happy Birthday to Pulumi open source!",
+          "link": "/blog/happy-birthday-to-pulumi-open-source/"
+        },
+        {
+          "text": "AWS CloudWatch made easy with Pulumi Infrastructure-as-Code",
+          "link": "/blog/aws-cloudwatch-made-easy-with-pulumi-infrastructure-as-code/"
+        },
+        {
+          "text": "Mapbox IOT-as-code with Pulumi Crosswalk for AWS",
+          "link": "/blog/mapbox-iot-as-code-with-pulumi-crosswalk-for-aws/"
+        },
+        {
+          "text": "Introducing Pulumi Crosswalk for AWS: The Easiest Way to AWS",
+          "link": "/blog/introducing-pulumi-crosswalk-for-aws-the-easiest-way-to-aws/"
+        },
+        {
+          "text": "Using Terraform Remote State with Pulumi",
+          "link": "/blog/using-terraform-remote-state-with-pulumi/"
+        },
+        {
+          "text": "Create Secure Jupyter Notebooks on Kubernetes using Pulumi",
+          "link": "/blog/create-secure-jupyter-notebooks-on-kubernetes-using-pulumi/"
+        },
+        {
+          "text": "Managing your MySQL databases with Pulumi",
+          "link": "/blog/managing-your-mysql-databases-with-pulumi/"
+        },
+        {
+          "text": "Continuous Delivery with GitLab and Pulumi on Amazon EKS",
+          "link": "/blog/continuous-delivery-with-gitlab-and-pulumi-on-amazon-eks/"
+        },
+        {
+          "text": "Pulumi: A Better Way to Kubernetes",
+          "link": "/blog/pulumi-a-better-way-to-kubernetes/"
+        },
+        {
+          "text": "Managing Secrets with Pulumi",
+          "link": "/blog/managing-secrets-with-pulumi/"
+        },
+        {
+          "text": "Pulumi and Docker: Development to Production",
+          "link": "/blog/pulumi-and-docker-development-to-production/"
+        },
+        {
+          "text": "Create AKS Clusters with Monitoring and Logging",
+          "link": "/blog/create-aks-clusters-with-monitoring-and-logging-with-pulumi-azure-open-source-sdks/"
+        },
+        {
+          "text": "Serverless as Simple Callbacks with Azure Functions",
+          "link": "/blog/serverless-as-simple-callbacks-with-pulumi-and-azure-functions/"
+        },
+        {
+          "text": "CI/CD Made Easy with Pulumi and Azure Pipelines",
+          "link": "/blog/cd-made-easy-with-pulumi-and-azure-pipelines/"
+        },
+        {
+          "text": "Level up your Azure Platform as a Service Applications",
+          "link": "/blog/level-up-your-azure-platform-as-a-service-applications-with-pulumi/"
+        },
+        {
+          "text": "Get Started with Docker on AWS Fargate using Pulumi",
+          "link": "/blog/get-started-with-docker-on-aws-fargate-using-pulumi/"
+        },
+        {
+          "text": "Protecting Your APIs with Lambda Authorizers and Pulumi",
+          "link": "/blog/protecting-your-apis-with-lambda-authorizers-and-pulumi/"
+        },
+        {
+          "text": "Kubernetes RBAC in AWS EKS with open source Pulumi packages",
+          "link": "/blog/simplify-kubernetes-rbac-in-amazon-eks-with-open-source-pulumi-packages/"
+        },
+        {
+          "text": "Announcing Per User Pricing and Unlimited Stacks for Teams",
+          "link": "/blog/announcing-per-user-pricing-and-unlimited-stacks-for-teams/"
+        },
+        {
+          "text": "Testing Your Infrastructure as Code with Pulumi",
+          "link": "/blog/testing-your-infrastructure-as-code-with-pulumi/"
+        },
+        {
+          "text": "Simple Serverless programming with Google Cloud Functions",
+          "link": "/blog/simple-serverless-programming-with-google-cloud-functions-and-pulumi/"
+        },
+        {
+          "text": "Getting Started on Google Cloud Platform with Pulumi",
+          "link": "/blog/pulumi-heart-google-cloud-platform/"
+        },
+        {
+          "text": "Programming the Cloud with Python",
+          "link": "/blog/programming-the-cloud-with-python/"
+        },
+        {
+          "text": "Unified Logs with pulumi logs",
+          "link": "/blog/unified-logs-with-pulumi-logs/"
+        },
+        {
+          "text": "Announcing Support for Email-based Identities",
+          "link": "/blog/announcing-support-for-email-based-identities/"
+        },
+        {
+          "text": "Simplified Outputs in Pulumi 0.17",
+          "link": "/blog/simplified-outputs-in-pulumi-0.17.0/"
+        },
+        {
+          "text": "Easy Serverless Apps and Infrastructure",
+          "link": "/blog/easy-serverless-apps-and-infrastructure-real-events-real-code/"
+        },
+        {
+          "text": "Improving Kubernetes Management with Pulumi's Await Logic",
+          "link": "/blog/improving-kubernetes-management-with-pulumis-await-logic/"
+        },
+        {
+          "text": "If you liked ksonnet, you'll love Pulumi!",
+          "link": "/blog/if-you-liked-ksonnet-youll-love-pulumi/"
+        },
+        {
+          "text": "Managing F5 BIG-IP Systems with Pulumi",
+          "link": "/blog/managing-f5-big-ip-systems-with-pulumi/"
+        },
+        {
+          "text": "Pulumi now supports Atlassian Identity",
+          "link": "/blog/pulumi-now-supports-atlassian-identity/"
+        },
+        {
+          "text": "Getting to ChatOps with Pulumi Webhooks",
+          "link": "/blog/getting-to-chatops-with-pulumi-webhooks/"
+        },
+        {
+          "text": "Serverless on AWS with Pulumi: Simple, Event-based Functions",
+          "link": "/blog/serverless-on-aws-with-pulumi-simple-event-based-functions/"
+        },
+        {
+          "text": "Upcoming AWS + Pulumi Webinar on Feb 5",
+          "link": "/blog/upcoming-aws-pulumi-webinar-on-feb-5/"
+        }
+      ]
+    },
+    {
+      "text": "2018 年",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "2018 Year at a Glance",
+          "link": "/blog/2018-year-at-a-glance/"
+        },
+        {
+          "text": "Connecting multiple identities to Pulumi",
+          "link": "/blog/connecting-multiple-identities-to-pulumi/"
+        },
+        {
+          "text": "Delivering Cloud Native Infrastructure as Code",
+          "link": "/blog/delivering-cloud-native-infrastructure-as-code-a-pulumi-white-paper/"
+        },
+        {
+          "text": "Welcoming GitLab users to Pulumi",
+          "link": "/blog/welcoming-gitlab-users-to-pulumi/"
+        },
+        {
+          "text": "Epsagon: Define, Deploy and Monitor Serverless Applications",
+          "link": "/blog/pulumi-and-epsagon-define-deploy-and-monitor-serverless-applications/"
+        },
+        {
+          "text": "Meet the Pulumi team at AWS re:Invent",
+          "link": "/blog/meet-the-pulumi-team-at-aws-reinvent/"
+        },
+        {
+          "text": "Reusable CI/CD components with CircleCI Orbs for Pulumi",
+          "link": "/blog/reusable-cicd-components-with-circleci-orbs-for-pulumi/"
+        },
+        {
+          "text": "Data science on demand: spinning up a Wallaroo cluster",
+          "link": "/blog/data-science-on-demand-spinning-up-a-wallaroo-cluster-is-easy-with-pulumi/"
+        },
+        {
+          "text": "From Terraform to Infrastructure as Software",
+          "link": "/blog/from-terraform-to-infrastructure-as-software/"
+        },
+        {
+          "text": "Using Helm and Pulumi to define cloud native infrastructure",
+          "link": "/blog/using-helm-and-pulumi-to-define-cloud-native-infrastructure-as-code/"
+        },
+        {
+          "text": "Building a future of cloud engineering",
+          "link": "/blog/building-a-future-of-cloud-engineering/"
+        },
+        {
+          "text": "Continuous Delivery to Any Cloud using GitHub Actions",
+          "link": "/blog/continuous-delivery-to-any-cloud-using-github-actions-and-pulumi/"
+        },
+        {
+          "text": "Lambdas as Lambdas: The magic of simple serverless Functions",
+          "link": "/blog/lambdas-as-lambdas-the-magic-of-simple-serverless-functions/"
+        },
+        {
+          "text": "How do Kubernetes Deployments work?",
+          "link": "/blog/how-do-kubernetes-deployments-work-an-adversarial-perspective/"
+        },
+        {
+          "text": "Running a Serverless Node.js HTTP Server on AWS and Azure",
+          "link": "/blog/running-a-serverles-nodejs-http-server-on-aws-and-azure/"
+        },
+        {
+          "text": "Building new Pulumi projects and stacks from templates",
+          "link": "/blog/building-new-pulumi-projects-and-stacks-from-templates/"
+        },
+        {
+          "text": "kubespy trace: a real-time view into of a Kubernetes Service",
+          "link": "/blog/kubespy-trace-a-real-time-view-into-the-heart-of-a-kubernetes-service/"
+        },
+        {
+          "text": "Advanced TypeScript type FTW!",
+          "link": "/blog/advanced-typescript-type-ftw/"
+        },
+        {
+          "text": "Kubespy, and the lifecycle of a Pod, in 4 images",
+          "link": "/blog/kubespy-and-the-lifecycle-of-a-kubernetes-pod-in-four-images/"
+        },
+        {
+          "text": "Cloud Native Infrastructure with Kubernetes and Pulumi",
+          "link": "/blog/cloud-native-infrastructure-with-kubernetes-and-pulumi/"
+        },
+        {
+          "text": "Program Kubernetes with 11 Pulumi Pearls",
+          "link": "/blog/program-kubernetes-with-11-cloud-native-pulumi-pearls/"
+        },
+        {
+          "text": "Simple, Reproducible Kubernetes Deployments",
+          "link": "/blog/simple-reproducible-kubernetes-deployments/"
+        },
+        {
+          "text": "Announcing Pulumi 0.15",
+          "link": "/blog/announcing-pulumi-0.15-kubernetes-cicd-openstack-and-more/"
+        },
+        {
+          "text": "Creating and Reusing Cloud Components using Package Managers",
+          "link": "/blog/creating-and-reusing-cloud-components-using-package-managers/"
+        },
+        {
+          "text": "Program the Cloud with 12 Pulumi Pearls",
+          "link": "/blog/program-the-cloud-with-12-pulumi-pearls/"
+        },
+        {
+          "text": "Provisioning and Managing Cloud Infrastructure with Pulumi",
+          "link": "/blog/provisioning-and-managing-cloud-infrastructure-with-pulumi/"
+        },
+        {
+          "text": "Serving a Static Website on AWS with Pulumi",
+          "link": "/blog/serving-a-static-website-on-aws-with-pulumi/"
+        },
+        {
+          "text": "Managing GitHub Webhooks with Pulumi",
+          "link": "/blog/managing-github-webhooks-with-pulumi/"
+        },
+        {
+          "text": "Using Pulumi with AWS SQS and Lambdas",
+          "link": "/blog/using-pulumi-with-aws-sqs-and-lambdas/"
+        },
+        {
+          "text": "Build your first serverless app using only JavaScript",
+          "link": "/blog/building-your-first-serverless-app-using-only-javascript/"
+        },
+        {
+          "text": "How to deploy Jenkins to Kubernetes with Pulumi",
+          "link": "/blog/how-to-deploy-jenkins-to-kubernetes-with-pulumi/"
+        },
+        {
+          "text": "How we use Pulumi to build Pulumi",
+          "link": "/blog/how-we-use-pulumi-to-build-pulumi/"
+        },
+        {
+          "text": "Code, Deploy, and Manage a Serverless REST API on AWS",
+          "link": "/blog/code-deploy-and-manage-a-serverless-rest-api-on-aws-with-pulumi/"
+        },
+        {
+          "text": "Build a Video Thumbnailer on AWS",
+          "link": "/blog/build-a-video-thumbnailer-with-pulumi-using-lambdas-containers-and-infrastructure-on-aws/"
+        },
+        {
+          "text": "Deploying production-ready containers with Pulumi",
+          "link": "/blog/deploying-production-ready-containers-with-pulumi/"
+        },
+        {
+          "text": "Introducing Pulumi, a Cloud Development Platform",
+          "link": "/blog/introducing-pulumi-a-cloud-development-platform/"
+        }
+      ]
+    }
+  ]
+}
