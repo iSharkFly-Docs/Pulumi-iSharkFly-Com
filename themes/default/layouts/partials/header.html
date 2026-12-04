@@ -1,0 +1,164 @@
+<nav class="top-nav-bar transition-all">
+    <div class="top-nav-container lg:container">
+        {{ partial "banner" . }}
+        <ul class="hidden w-full lg:flex lg:w-1/2 justify-end items-center order-first lg:order-last">
+            <li class="github-widget mr-8">
+                <a data-track="header-github-pulumi" class="github-button" href="https://github.com/pulumi/pulumi" data-size="small" data-show-count="true" aria-label="Star pulumi/pulumi on GitHub">Star</a>
+            </li>
+            <li class="mr-8"><a data-track="header-github" href="{{ relref . "/docs" }}">
+                <i class="fas fa-book"></i>
+                Docs
+            </a></li>
+            <li class="mr-8"><a data-track="header-slack" href="https://slack.pulumi.com/" target="_blank">
+                <i class="fab fa-slack"></i>
+                Slack
+            </a></li>
+            <li><a data-track="header-console" href="https://app.pulumi.com/" target="_blank">
+                <i class="fas fa-user-circle"></i>
+                Sign In
+            </a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="header-container">
+    <nav class="lg:container lg:mx-auto">
+        <header>
+            <div class="flex flex-wrap lg:flex-nowrap w-full">
+                <div class="logo-container">
+                    <a data-track="header-pulumi-logo" class="block" href="/">
+                        <img class="h-8 block" src="/images/logo/logo-on-white.svg" alt="Pulumi logo">
+                    </a>
+                </div>
+
+                <ul class="desktop-menu">
+                    <li class="header-nav-item-drop-down">
+                        <span class="dropdown-title">Cloud Engineering</span>
+                        <span class="dropdown-menu-caret"></span>
+                        <div class="header-nav-drop-down-menu">
+                            <ul>
+                                <a href="{{ relref . "/cloud-engineering" }}">
+                                    <li class="header-dropdown-item mb-3">
+                                        Overview
+                                    </li>
+                                </a>
+                                <a href="{{ relref . "/solutions" }}">
+                                    <li class="header-dropdown-item my-3">
+                                        Solutions
+                                    </li>
+                                </a>
+                                <a href="{{ relref . "/case-studies" }}">
+                                    <li class="header-dropdown-item mt-3">
+                                        Case Studies
+                                    </li>
+                                </a>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li>
+                        <a href="{{ relref . "/product" }}">Products</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ relref . "/pricing" }}">Pricing</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ relref . "/docs" }}">Docs</a>
+                    </li>
+
+                    <li class="header-nav-item-drop-down">
+                        <span class="dropdown-title">Learn</span>
+                        <span class="dropdown-menu-caret"></span>
+                        <div class="header-nav-drop-down-menu learn-menu">
+                            <ul>
+                                <a href="{{ relref . "/blog" }}">
+                                    <li class="header-dropdown-item mb-3">
+                                        Blog
+                                    </li>
+                                </a>
+                                <a href="{{ relref . "/resources" }}">
+                                    <li class="header-dropdown-item my-3">
+                                        Resources
+                                    </li>
+                                </a>
+                                <a href="{{ relref . "/docs/tutorials" }}">
+                                    <li class="header-dropdown-item my-3">
+                                        Tutorials
+                                    </li>
+                                </a>
+                                <a href="{{ relref . "/resources#upcoming" }}">
+                                    <li class="header-dropdown-item mt-3">
+                                        Workshops
+                                    </li>
+                                </a>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+
+                <input class="mobile-menu-toggle" type="checkbox" id="mobile-menu" name="mobile-menu" />
+                <span class="mobile-menu-icon">
+                    <label class="mobile-menu-closed" for="mobile-menu">
+                        {{ partial "icon" (dict "icon" "hamburger-closed") }}
+                    </label>
+                    <label class="mobile-menu-open hidden" for="mobile-menu">
+                        {{ partial "icon" (dict "icon" "hamburger-open") }}
+                    </label>
+                </span>
+
+                <ul class="mobile-menu">
+                    <ul>
+                        <li class="mobile-menu-item"><a href="{{ relref . "/cloud-engineering" }}">Cloud Engineering</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/cloud-engineering" }}">Overview</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/solutions" }}">Solutions</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/case-studies" }}">Case Studies</a></li>
+
+                        <li class="mobile-menu-item"><a href="{{ relref . "/product" }}">Products</a></li>
+
+                        <li class="mobile-menu-item"><a href="{{ relref . "/pricing" }}">Pricing</a></li>
+
+                        <li class="mobile-menu-item"><a href="{{ relref . "/docs" }}">Docs</a></li>
+
+                        <li class="mobile-menu-item"><a href="#">Learn</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/blog" }}">Blog</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/resources" }}">Resources</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/docs/tutorials" }}">Tutorials</a></li>
+                        <li class="mobile-menu-subitem"><a href="{{ relref . "/resources#upcoming" }}">Workshops</a></li>
+                    </ul>
+                    <div class="flex border-t-2">
+                        <div class="w-1/4 text-center">
+                            <p>Github</p>
+                        </div>
+
+                        <div class="w-1/4 text-center">
+                            <p>Docs</p>
+                        </div>
+
+                        <div class="w-1/4 text-center">
+                            <p>Slack</p>
+                        </div>
+
+                        <div class="w-1/4 text-center">
+                            <p>Sign In</p>
+                        </div>
+                    </div>
+                    <div class="text-center bg-violet-500 text-white py-4">
+                        Get Started
+                    </div>
+                </ul>
+
+                <div class="cta-container">
+                    <a class="header-btn-primary"
+                        data-track="header-get-started"
+                        href="{{ relref . "/docs/get-started" }}"
+                        title="Get started with Pulumi by creating your first project"
+                    >
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </header>
+    </nav>
+</div>
