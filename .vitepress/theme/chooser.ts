@@ -10,6 +10,8 @@ export const DEFAULTS: Record<string, string> = {
   'k8s-language': 'typescript',
   os: 'macos',
   cloud: 'aws',
+  'tf-tool': 'terraform',
+  pythontoolchain: 'pip',
 }
 
 export const LABELS: Record<string, string> = {
@@ -21,6 +23,16 @@ export const LABELS: Record<string, string> = {
   fsharp: 'F#',
   visualbasic: 'VB',
   yaml: 'YAML',
+  java: 'Java',
+  hcl: 'HCL',
+  opa: 'OPA',
+  terraform: 'Terraform',
+  opentofu: 'OpenTofu',
+  pip: 'pip',
+  uv: 'uv',
+  poetry: 'Poetry',
+  docker: 'Docker',
+  digitalocean: 'DigitalOcean',
   macos: 'macOS',
   linux: 'Linux',
   windows: 'Windows',

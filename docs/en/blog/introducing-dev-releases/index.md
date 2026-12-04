@@ -1,0 +1,50 @@
+---
+title: "Introducing Dev Releases for the Pulumi CLI and SDKs"
+description: "Introducing Dev Releases for the Pulumi CLI and SDKs: early releases to enable customers to access changes as soon as they have been merged."
+date: 2024-04-02
+authors: ["thomas-gummerer"]
+tags: ["cli", "sdk", "pre-release"]
+---
+# Introducing Dev Releases for the Pulumi CLI and SDKs
+
+<p class="blog-meta">2024-04-02 · thomas-gummerer</p>
+
+At Pulumi, the stability of our CLI and SDK releases is critically important.  A lot of infrastructure is built and deployed using Pulumi, and any bugs in how that infrastructure is deployed can cause outages.  While we put a lot of emphasis on unit and integration testing, we are also constantly investing in new ways to provide additional safeguards to ensure we always deliver stable releases.  To that end, we are introducing new dev releases of our CLI and SDKs, which will enable users who want to work with the very latest bits to try them out before they are deployed widely to the entire Pulumi user base.  This blog post will walk you through how we are using them internally, and how you can too!
+
+
+## What are dev releases?
+
+On every push to the main branch, in other words every time a pull request is merged, we publish a new dev release for both the CLI and the Pulumi core SDKs.  For the CLI, we publish the binaries for all supported platforms to S3, while for the SDKs we create pre-release versions in whatever form the various package managers support.
+
+This means these dev releases always include all the latest features and bug fixes, that will be in the next stable release.  And while it was always possible to get the latest CLI or SDKs with some moderate effort depending on the platform and language, having these be proper releases makes for a much more standardized experience on how to install them.
+
+Dev releases of the CLI can be [installed](/en/docs/install/#install-a-specific-version-or-a-dev-build) on Linux, macOS, and Windows. For example, on Linux or macOS:
+
+```bash
+$ curl -fsSL https://get.pulumi.com | sh -s -- --version dev
+```
+
+Dev SDKs are currently available for [Node.js](/en/docs/iac/languages-sdks/javascript/#dev-versions), [Python](/en/docs/iac/languages-sdks/python/#dev-versions), [.NET](/en/docs/iac/languages-sdks/dotnet/#dev-versions), and [Go](/en/docs/iac/languages-sdks/go/#dev-versions). For example, installing the dev release of the Node.js SDK with `npm`:
+
+```bash
+$ npm add @pulumi/pulumi@dev
+```
+
+## How are we using them internally at Pulumi?
+
+At Pulumi we are not only developers of our product, but we also love using it internally.  All deploys for Pulumi Cloud are orchestrated by Pulumi.  In addition we use Pulumi for managing other things such as this blog, and even access management to services we are using is partly done with Pulumi.  All of these are a great way for us to test our software in real world use cases, before releasing it.
+
+In addition to that, we also use the dev releases for testing both our [templates](https://github.com/pulumi/templates/) and [examples](https://github.com/pulumi/examples/).  This is a huge set of Pulumi programs, that can help figure out problems early.
+
+## How you can leverage dev releases
+
+In addition to making it easier for us to test new code that gets merged, and making sure we can release the most stable software possible, we also wanted to make it easier for users to use these dev releases.  There's a couple reasons why these could help your organization:
+
+- A bug fix has been merged, but not yet released?  You can get it a few minutes after it is merged via the dev release channel
+- You want to make sure your production stacks work well with the latest version of Pulumi?  Use dev releases with your dev stacks for some early testing.  We'd be delighted with any bugs that are reported before they make it into a release.
+
+## How to get started
+
+For instructions on how to use the CLI dev releases see the [Install Docs](/en/docs/install/#install-a-specific-version-or-a-dev-build), and for pre-release versions of dev SDKs see the docs for [Node.js](/en/docs/iac/languages-sdks/javascript/#dev-versions), [Python](/en/docs/iac/languages-sdks/python/#dev-versions), [.NET](/en/docs/iac/languages-sdks/dotnet/#dev-versions), and [Go](/en/docs/iac/languages-sdks/go/#dev-versions).
+
+Happy building!

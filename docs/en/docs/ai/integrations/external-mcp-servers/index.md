@@ -1,0 +1,57 @@
+---
+title: "External MCP integrations"
+description: "Connect Pulumi Agents to issue trackers, monitoring tools, and other providers through external Model Context Protocol servers."
+---
+# External MCP integrations
+
+Connect monitoring tools and issue trackers so agents can query logs, read runbooks, and create or update issues. Each connection uses the service's [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server to make its tools available to the agent.
+
+You need permission to manage organization integrations (`org_integrations:update`) and credentials for the service you want to connect. Pulumi Cloud stores those credentials for the organization's agents.
+
+> [!INFO]
+> To let Claude Code, Codex, or another coding agent query Pulumi Cloud, see the [Pulumi MCP server](/en/docs/ai/guides/set-up-mcp-server/).
+
+## Enabling an MCP integration
+
+1. Follow the [provider instructions below](#configuration) to create credentials with the permissions the agent needs.
+1. Open **Agent settings** > **Integrations** > **MCP servers**.
+1. Find the provider under **Available** and select **Authorize**.
+1. Enter the required credentials, then select **Save**.
+1. [Select the integration for the agent](#per-task-control) before assigning work that needs it.
+
+The credentials determine which of the service's tools and resources the agent can use.
+
+## Select integrations for an agent or task {#per-task-control}
+
+For an agent your team configures, [add the integration to its configuration](/en/docs/ai/agents/configure/#select-integrations).
+
+All integrations connected to the organization are selected by default for Neo tasks. Before starting a task, turn off any integrations it does not need in the task composer. This selection applies only to that task.
+
+## Configuration
+
+- [Atlassian (Jira and Confluence)](/en/docs/ai/agents/integrations/atlassian/)
+- [Cloudflare](/en/docs/ai/agents/integrations/cloudflare/)
+- [Dash0](/en/docs/ai/agents/integrations/dash0/)
+- [Datadog](/en/docs/ai/agents/integrations/datadog/)
+- [Honeycomb](/en/docs/ai/agents/integrations/honeycomb/)
+- [Linear](/en/docs/ai/agents/integrations/linear/)
+- [New Relic](/en/docs/ai/agents/integrations/new-relic/)
+- [PagerDuty](/en/docs/ai/agents/integrations/pagerduty/)
+- [Sentry](/en/docs/ai/agents/integrations/sentry/)
+- [Supabase](/en/docs/ai/agents/integrations/supabase/)
+
+## Credential storage
+
+Pulumi Cloud encrypts the credentials with a key specific to your organization and uses them to authenticate requests to the connected tool. The language model does not receive the credentials, and they are not stored in the task's state.
+
+## Disabling an integration
+
+To remove an integration from your organization, navigate to **Agent settings**, select **Integrations**, open **MCP servers**, find the integration, and select **Manage integration**, then **Disconnect integration**.
+
+Disabling an integration deletes its stored credentials and immediately prevents any new tasks from using it. Existing tasks reload the available integrations when the agent next resumes work. To revoke credentials already in use, revoke them at the provider.
+
+## If an integration fails
+
+If an integration fails, check that its credentials are valid, that they grant access to the requested data, and that the provider's MCP server is reachable. To replace expired credentials, disconnect the integration, then connect the same provider again with new credentials. Agents cannot use the integration until you reconnect it. Once reconnected, it is available to agents that already had it selected.
+
+If Pulumi cannot retrieve or decrypt the stored credentials, the task may fail to start or continue.

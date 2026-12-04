@@ -1,0 +1,55 @@
+---
+title: "Building & Extending"
+description: "Learn how to build custom components, providers, and packages to extend Pulumi's capabilities."
+---
+# Building & Extending Pulumi
+
+Pulumi's extensibility model allows you to build reusable abstractions, integrate new platforms, and share infrastructure patterns across your organization.
+
+These guides show you how to create custom components that encapsulate best practices, build providers for platforms not yet supported, package your work for distribution, and integrate existing infrastructure tools into your Pulumi programs.
+
+## Components
+
+Build reusable infrastructure components to encapsulate and share infrastructure patterns.
+
+**[When to Build a Component](/en/docs/iac/guides/building-extending/components/when-to-build-a-component/)** - Understand what a component gives you that a plain function cannot, and when a function is the better choice.
+
+**[Build a Component](/en/docs/iac/guides/building-extending/components/build-a-component/)** - Learn the process for creating custom Pulumi components that bundle multiple resources into reusable abstractions with built-in best practices.
+
+**[Testing Components](/en/docs/iac/guides/building-extending/components/testing-components/)** - Write automated tests for your components to ensure they work correctly and maintain quality as they evolve.
+
+**[Packaging Components](/en/docs/iac/guides/building-extending/components/packaging-components/)** - Choose the right packaging approach for your components: native language package, source-based plugin package, or executable-based plugin package.
+
+## Packages
+
+Package and distribute your components and providers for use across teams and projects.
+
+**[Pulumi Packages](/en/docs/iac/concepts/packages/)** - Overview of Pulumi packages and how they enable sharing infrastructure code across all Pulumi languages.
+
+**[Local SDKs](/en/docs/iac/guides/building-extending/packages/local-sdks/)** - Develop and test packages locally before publishing them to registries.
+
+**[Publishing to the Pulumi Registry](/en/docs/iac/guides/building-extending/packages/publishing-packages/)** - Publish packages to the public Pulumi Registry. For publishing to the Pulumi IDP Private Registry, see [Publishing Components from GitHub Actions](/en/docs/idp/guides/publishing-from-github-actions/).
+
+**[Schema](/en/docs/iac/guides/building-extending/packages/schema/)** - Define package schemas that drive SDK generation and documentation for all supported languages.
+
+## Providers
+
+Create custom providers to integrate new cloud platforms and services with Pulumi.
+
+**[Build a Provider](/en/docs/iac/guides/building-extending/providers/build-a-provider/)** - Step-by-step guide to building a Pulumi provider that enables infrastructure management for any API or service.
+
+**[Pulumi Go Provider SDK](/en/docs/iac/guides/building-extending/packages/pulumi-go-provider-sdk/)** - Reference documentation for the SDK used to build native Pulumi providers with full access to the resource model.
+
+**[Debugging Providers](/en/docs/iac/guides/building-extending/providers/debugging-providers/)** - Techniques and tools for troubleshooting provider development and diagnosing issues.
+
+## Templates
+
+Create project templates for bootstrapping new Pulumi projects.
+
+**[Creating Templates](/en/docs/iac/guides/building-extending/creating-templates/)** - Build custom templates that can be used with `pulumi new` to quickly bootstrap new projects with your preferred configurations and patterns.
+
+## Using Existing Tools
+
+Leverage existing infrastructure tools and modules within Pulumi programs.
+
+**[Use Terraform Module](/en/docs/integrations/terraform/modules/)** - Integrate Terraform modules into Pulumi programs to reuse existing infrastructure code without rewriting it.
