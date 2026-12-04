@@ -57,6 +57,8 @@ Duration: 4s
 
 You can check out your new static website at the URL in the `Outputs` section of your update or you can make a `curl` request and see the contents of your `index.html` object printed out in your terminal.
 
+<Chooser type="language" options="typescript,python,go,csharp" />
+
 <Choosable type="language" values="typescript">
 
 ```bash
