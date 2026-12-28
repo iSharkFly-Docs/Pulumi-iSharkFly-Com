@@ -6,6 +6,10 @@ aside: false
 
 # Pulumi 博客
 
+## 2024 年
+
+- 2024-11-18 [Fargate vs EC2: How to Choose for ECS and EKS](/blog/fargate-vs-ec2/)
+
 ## 2021 年
 
 - 2021-05-12 [Testable IAM Policy Documents](/blog/testable-iam-policy-documents/)

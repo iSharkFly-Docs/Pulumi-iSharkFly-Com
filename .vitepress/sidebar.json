@@ -1381,6 +1381,16 @@
       "link": "/blog/"
     },
     {
+      "text": "2024 年",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Fargate vs EC2: How to Choose for ECS and EKS",
+          "link": "/blog/fargate-vs-ec2/"
+        }
+      ]
+    },
+    {
       "text": "2021 年",
       "collapsed": false,
       "items": [

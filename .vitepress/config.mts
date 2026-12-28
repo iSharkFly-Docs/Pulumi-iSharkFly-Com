@@ -1,13 +1,17 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import footnote from 'markdown-it-footnote';
 import { defineConfig, type DefaultTheme } from 'vitepress';
 import sidebarJson from './sidebar.json' with { type: 'json' };
 import sidebarEnJson from './sidebar.en.json' with { type: 'json' };
+import sidebarDevJson from './sidebar.developer.json' with { type: 'json' };
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const srcDir = path.join(rootDir, 'docs');
 
+// 开发者文档侧边栏：由 scripts/sync_developer_docs.mjs 生成，不要手工修改。
+const sidebarDev = sidebarDevJson as Record<'/developer/' | '/en/developer/', DefaultTheme.SidebarItem[]>;
 // 中文侧边栏：迁移时由 Hugo 的菜单和权重生成，之后手工维护。
 const sidebar = sidebarJson as DefaultTheme.SidebarMulti;
 // 英文侧边栏：由 scripts/sync_en_from_upstream.py 根据 Pulumi 官方文档生成，不要手工修改。
@@ -118,9 +122,10 @@ export default defineConfig({
           { text: '主页', link: '/' },
           { text: '文档', link: '/docs/', activeMatch: '^/docs/' },
           { text: '博客', link: '/blog/', activeMatch: '^/blog/' },
+          { text: '开发者文档', link: '/developer/', activeMatch: '^/developer/' },
           isharkflyNav(true),
         ],
-        sidebar,
+        sidebar: { ...sidebar, '/developer/': sidebarDev['/developer/'] },
       },
     },
     en: {
@@ -135,9 +140,10 @@ export default defineConfig({
           { text: 'Home', link: `${EN_PREFIX}/` },
           { text: 'Docs', link: `${EN_PREFIX}/docs/`, activeMatch: '^/en/docs/' },
           { text: 'Blog', link: `${EN_PREFIX}/blog/`, activeMatch: '^/en/blog/' },
+          { text: 'Developer Docs', link: `${EN_PREFIX}/developer/`, activeMatch: '^/en/developer/' },
           isharkflyNav(false),
         ],
-        sidebar: sidebarEn,
+        sidebar: { ...sidebarEn, '/en/developer/': sidebarDev['/en/developer/'] },
       },
     },
   },
@@ -181,6 +187,14 @@ export default defineConfig({
   ],
   markdown: {
     theme: { light: 'github-light', dark: 'github-dark' },
+    config(md) {
+      md.use(footnote);
+      // ```mermaid 代码块交给 Mermaid 组件渲染。
+      const fence = md.renderer.rules.fence!;
+      md.renderer.rules.fence = (tokens, idx, ...rest) => tokens[idx].info.trim() === 'mermaid'
+        ? `<Mermaid code="${encodeURIComponent(tokens[idx].content)}" />`
+        : fence(tokens, idx, ...rest);
+    },
   },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config

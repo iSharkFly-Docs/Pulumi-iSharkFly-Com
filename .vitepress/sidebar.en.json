@@ -5149,7 +5149,7 @@
           "link": "/en/blog/yaml-terraform-pulumi-whats-the-smart-choice-for-deployment-automation-with-kubernetes/"
         },
         {
-          "text": "Fargate vs EC2",
+          "text": "Fargate vs EC2: How to Choose for ECS and EKS",
           "link": "/en/blog/fargate-vs-ec2/"
         },
         {

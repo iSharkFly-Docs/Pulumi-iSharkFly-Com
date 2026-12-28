@@ -82,6 +82,21 @@ python scripts/sync_en_from_upstream.py ../pulumi-docs   # 需要 PyYAML
 
 站内链接指向本站已有的英文页面；本站没有的页面（Registry、`/up/`、产品页等）指向 [pulumi.com](https://www.pulumi.com/)。
 
+## 开发者文档（/developer/）
+
+[pulumi/pulumi](https://github.com/pulumi/pulumi) 源码仓库 `docs/` 目录下的开发者文档（架构、贡献、调试等），从镜像 [iSharkFly-Open/pulumi](https://src.sharkdat.com/iSharkFly-Open/pulumi) 同步：
+
+```bash
+git clone --depth 1 https://src.sharkdat.com/iSharkFly-Open/pulumi.git ../pulumi
+node scripts/sync_developer_docs.mjs ../pulumi
+```
+
+| 路径 | 说明 |
+|---|---|
+| `docs/en/developer/` | 英文原文，每次同步都重新生成，不要手工修改 |
+| `docs/developer/` | 中文页面（目前是未翻译的英文原文）。脚本只创建缺少的文件，不覆盖已有译文；上游的改动需要手工合并 |
+| `.vitepress/sidebar.developer.json` | 中英文侧边栏，标题取自各页面的一级标题 |
+
 ## 部署
 
 Jenkins（见 `Jenkinsfile`）使用 corepack + pnpm 编译站点，并通过 wrangler 部署到 Cloudflare Workers 静态资源（见 `wrangler.jsonc`）：

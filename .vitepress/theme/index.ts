@@ -6,6 +6,7 @@ import './style.css'
 import AdSenseAside from './components/AdSenseAside.vue'
 import Chooser from './components/Chooser.vue'
 import Choosable from './components/Choosable.vue'
+import Mermaid from './components/Mermaid.vue'
 
 export default {
     extends: DefaultTheme,
@@ -19,5 +20,6 @@ export default {
         // Replacements for the Hugo chooser/choosable shortcodes used across the docs
         app.component('Chooser', Chooser)
         app.component('Choosable', Choosable)
+        app.component('Mermaid', Mermaid)
     }
 } satisfies Theme

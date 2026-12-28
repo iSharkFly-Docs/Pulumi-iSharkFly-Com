@@ -276,7 +276,7 @@ aside: false
 - 2024-11-27 [Pulumi + uv: Fast Python Package and Project Management](/en/blog/python-uv-toolchain/)
 - 2024-11-21 [DevSecOps Game-Changer: Security Automation That Delivers Business Results](/en/blog/devsecops-strategy-security-automation-tivity-health/)
 - 2024-11-18 [YAML, Terraform, Pulumi: What’s the Smart Choice for Deployment Automation with Kubernetes?](/en/blog/yaml-terraform-pulumi-whats-the-smart-choice-for-deployment-automation-with-kubernetes/)
-- 2024-11-18 [Fargate vs EC2](/en/blog/fargate-vs-ec2/)
+- 2024-11-18 [Fargate vs EC2: How to Choose for ECS and EKS](/en/blog/fargate-vs-ec2/)
 - 2024-11-12 [Pulumi's Latest Kubernetes Updates from KubeCon North America](/en/blog/kubecon-na-2024-roundup/)
 - 2024-11-12 [Announcing dependency caching for Pulumi Deployments](/en/blog/announcing-dependency-caching-deployments/)
 - 2024-11-11 [When to Use Cosmos DB](/en/blog/when-to-use-azure-cosmos-db/)
