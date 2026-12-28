@@ -1,0 +1,350 @@
+{
+  "/developer/": [
+    {
+      "text": "Pulumi developer documentation",
+      "link": "/developer/"
+    },
+    {
+      "text": "Contributing",
+      "link": "/developer/contributing/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Development",
+          "link": "/developer/contributing/development"
+        },
+        {
+          "text": "Documentation",
+          "link": "/developer/documentation/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Writing documentation",
+              "link": "/developer/documentation/writing"
+            },
+            {
+              "text": "Diagrams",
+              "link": "/developer/documentation/diagrams"
+            }
+          ]
+        },
+        {
+          "text": "Debugging",
+          "link": "/developer/debugging/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Engine",
+              "link": "/developer/debugging/engine"
+            },
+            {
+              "text": "Providers and Languages",
+              "link": "/developer/debugging/providers-and-languages"
+            },
+            {
+              "text": "Performance",
+              "link": "/developer/debugging/performance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Architecture",
+      "link": "/developer/architecture/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Deployment execution",
+          "link": "/developer/architecture/deployment-execution/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Resource registration",
+              "link": "/developer/architecture/deployment-execution/resource-registration"
+            },
+            {
+              "text": "State management and snapshots",
+              "link": "/developer/architecture/deployment-execution/state"
+            },
+            {
+              "text": "Importing resources",
+              "link": "/developer/architecture/deployment-execution/import"
+            },
+            {
+              "text": "Deployment Steps",
+              "link": "/developer/architecture/deployment-execution/steps"
+            },
+            {
+              "text": "Callbacks",
+              "link": "/developer/architecture/deployment-execution/callbacks"
+            },
+            {
+              "text": "Component state migrations",
+              "link": "/developer/architecture/deployment-execution/state-migrations"
+            }
+          ]
+        },
+        {
+          "text": "Type system",
+          "link": "/developer/architecture/types/"
+        },
+        {
+          "text": "Plugins",
+          "link": "/developer/architecture/plugins"
+        },
+        {
+          "text": "Providers",
+          "link": "/developer/architecture/providers/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "The built-in provider",
+              "link": "/developer/architecture/providers/built-in"
+            },
+            {
+              "text": "Default providers",
+              "link": "/developer/architecture/providers/default"
+            },
+            {
+              "text": "Component providers",
+              "link": "/developer/architecture/providers/components"
+            },
+            {
+              "text": "Dynamic providers",
+              "link": "/developer/architecture/providers/dynamic"
+            },
+            {
+              "text": "Parameterized Providers",
+              "link": "/developer/architecture/providers/parameterized"
+            },
+            {
+              "text": "Resource Provider Implementer's Guide",
+              "link": "/developer/architecture/providers/implementers-guide"
+            }
+          ]
+        },
+        {
+          "text": "Language hosts",
+          "link": "/developer/architecture/languages"
+        },
+        {
+          "text": "Converters",
+          "link": "/developer/architecture/converters"
+        },
+        {
+          "text": "Resources",
+          "link": "/developer/architecture/resources/"
+        },
+        {
+          "text": "Testing",
+          "link": "/developer/architecture/testing/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "architecture/testing/unit.md",
+              "link": "/developer/architecture/testing/unit"
+            },
+            {
+              "text": "From the repository root, build the Pulumi CLI and the Go, Python and Node.js language runtimes.",
+              "link": "/developer/architecture/testing/integration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "References",
+      "link": "/developer/references/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Pulumi Package Metaschema",
+          "link": "/developer/references/metaschema"
+        },
+        {
+          "text": "Deployment Schema",
+          "link": "/developer/references/deployment-schema"
+        }
+      ]
+    },
+    {
+      "text": "Logging",
+      "link": "/developer/architecture/logging"
+    }
+  ],
+  "/en/developer/": [
+    {
+      "text": "Pulumi developer documentation",
+      "link": "/en/developer/"
+    },
+    {
+      "text": "Contributing",
+      "link": "/en/developer/contributing/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Development",
+          "link": "/en/developer/contributing/development"
+        },
+        {
+          "text": "Documentation",
+          "link": "/en/developer/documentation/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Writing documentation",
+              "link": "/en/developer/documentation/writing"
+            },
+            {
+              "text": "Diagrams",
+              "link": "/en/developer/documentation/diagrams"
+            }
+          ]
+        },
+        {
+          "text": "Debugging",
+          "link": "/en/developer/debugging/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Engine",
+              "link": "/en/developer/debugging/engine"
+            },
+            {
+              "text": "Providers and Languages",
+              "link": "/en/developer/debugging/providers-and-languages"
+            },
+            {
+              "text": "Performance",
+              "link": "/en/developer/debugging/performance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Architecture",
+      "link": "/en/developer/architecture/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Deployment execution",
+          "link": "/en/developer/architecture/deployment-execution/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Resource registration",
+              "link": "/en/developer/architecture/deployment-execution/resource-registration"
+            },
+            {
+              "text": "State management and snapshots",
+              "link": "/en/developer/architecture/deployment-execution/state"
+            },
+            {
+              "text": "Importing resources",
+              "link": "/en/developer/architecture/deployment-execution/import"
+            },
+            {
+              "text": "Deployment Steps",
+              "link": "/en/developer/architecture/deployment-execution/steps"
+            },
+            {
+              "text": "Callbacks",
+              "link": "/en/developer/architecture/deployment-execution/callbacks"
+            },
+            {
+              "text": "Component state migrations",
+              "link": "/en/developer/architecture/deployment-execution/state-migrations"
+            }
+          ]
+        },
+        {
+          "text": "Type system",
+          "link": "/en/developer/architecture/types/"
+        },
+        {
+          "text": "Plugins",
+          "link": "/en/developer/architecture/plugins"
+        },
+        {
+          "text": "Providers",
+          "link": "/en/developer/architecture/providers/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "The built-in provider",
+              "link": "/en/developer/architecture/providers/built-in"
+            },
+            {
+              "text": "Default providers",
+              "link": "/en/developer/architecture/providers/default"
+            },
+            {
+              "text": "Component providers",
+              "link": "/en/developer/architecture/providers/components"
+            },
+            {
+              "text": "Dynamic providers",
+              "link": "/en/developer/architecture/providers/dynamic"
+            },
+            {
+              "text": "Parameterized Providers",
+              "link": "/en/developer/architecture/providers/parameterized"
+            },
+            {
+              "text": "Resource Provider Implementer's Guide",
+              "link": "/en/developer/architecture/providers/implementers-guide"
+            }
+          ]
+        },
+        {
+          "text": "Language hosts",
+          "link": "/en/developer/architecture/languages"
+        },
+        {
+          "text": "Converters",
+          "link": "/en/developer/architecture/converters"
+        },
+        {
+          "text": "Resources",
+          "link": "/en/developer/architecture/resources/"
+        },
+        {
+          "text": "Testing",
+          "link": "/en/developer/architecture/testing/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "architecture/testing/unit.md",
+              "link": "/en/developer/architecture/testing/unit"
+            },
+            {
+              "text": "From the repository root, build the Pulumi CLI and the Go, Python and Node.js language runtimes.",
+              "link": "/en/developer/architecture/testing/integration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "References",
+      "link": "/en/developer/references/",
+      "collapsed": true,
+      "items": [
+        {
+          "text": "Pulumi Package Metaschema",
+          "link": "/en/developer/references/metaschema"
+        },
+        {
+          "text": "Deployment Schema",
+          "link": "/en/developer/references/deployment-schema"
+        }
+      ]
+    },
+    {
+      "text": "Logging",
+      "link": "/en/developer/architecture/logging"
+    }
+  ]
+}
